@@ -8,13 +8,22 @@ import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { RelatedArticles } from "@/components/articles/related-articles";
 import { SolutionOperatingGuides } from "@/components/articles/solution-operating-guides";
 type Props = { params: Promise<{ slug: string }> };
+const searchTitles: Partial<Record<(typeof solutions)[number]["slug"], string>> = {
+  memberships: "برنامج إدارة اشتراكات النادي والحضور",
+  "point-of-sale": "برنامج كاشير للأندية الرياضية وإدارة التحصيل",
+};
+
 export function generateStaticParams() {
   return solutions.map((s) => ({ slug: s.slug }));
 }
 export async function generateMetadata({ params }: Props) {
   const s = solutionBySlug((await params).slug);
   if (!s) notFound();
-  return pageMetadata(s.title, s.description, `/solutions/${s.slug}`);
+  return pageMetadata(
+    searchTitles[s.slug] ?? s.title,
+    s.description,
+    `/solutions/${s.slug}`,
+  );
 }
 async function SolutionContent({ params }: Props) {
   const s = solutionBySlug((await params).slug);

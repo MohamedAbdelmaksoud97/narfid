@@ -3,7 +3,7 @@ import { LandingArticles } from "@/components/articles/landing-articles";
 import { organizationSchema, structuredJson, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "نرفد — السند التقني للمؤسسات الرياضية",
+  "برنامج إدارة الأندية الرياضية في السعودية",
   "منظومة لإدارة الأعضاء والاشتراكات والحجوزات ونقاط البيع والمطبخ ومخزون المنتجات والفروع. اكتشف حلول نرفد وباقات الاشتراك السنوية.",
   "/",
 );

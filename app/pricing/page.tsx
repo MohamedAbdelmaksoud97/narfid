@@ -15,7 +15,7 @@ import { buttonVariants } from "@/components/ui/button";
 const description =
   "قارن باقات نرفد السنوية لإدارة المؤسسات الرياضية، من العضويات إلى المطبخ والمخزون والحجوزات والفروع، مع نطاق واضح قبل الاتفاق.";
 export const metadata = pageMetadata(
-  "باقات إدارة المؤسسات الرياضية السنوية",
+  "أسعار برنامج إدارة الأندية الرياضية",
   description,
   "/pricing",
 );
