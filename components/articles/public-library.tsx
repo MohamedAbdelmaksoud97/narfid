@@ -107,7 +107,7 @@ export async function PublicArticleLibrary({ page }: { page: number }) {
           <nav className="article-pagination" aria-label="صفحات المقالات">
             {page > 1 && (
               <Link
-                href={`/articles?page=${page - 1}`}
+                href={page === 2 ? "/articles" : `/articles?page=${page - 1}`}
                 className={buttonVariants({ variant: "outline", size: "sm" })}
               >
                 السابق

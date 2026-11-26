@@ -35,3 +35,7 @@ For each future real observation append: question ID, provider/model, exact prom
 ## Weekly check — 2026-11-19
 
 All 25 prompts: ChatGPT, Perplexity and Google AI Overviews **not verified**. No connected actual assistant-answer/citation provider is available. Web search results are not assistant answers; no brand-absence or sentiment conclusion recorded. Current approved pricing facts were rechecked in live public HTML and updated in `context.md`. Next weekly check November 26, subject to provider availability.
+
+## Weekly check — 2026-11-26
+
+All 25 prompts remain **unverified** across ChatGPT, Perplexity and Google AI Overviews. This run had no connected answer or citation provider. The live pricing fact check confirms the four annual prices for future comparison. [Pricing evidence](reports/2026-11-26-facts.json).

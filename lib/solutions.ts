@@ -36,9 +36,9 @@ export const solutions = [
     title: "إدارة حجوزات الملاعب والحصص والتدريب",
     shortTitle: "الحجوزات والتدريب",
     description:
-      "اربط مورد الحجز وموعده وسعته والمشاركين والتحصيل في منظومة لإدارة حجوزات المؤسسات الرياضية.",
+      "أدر حجوزات ملاعب البادل وكرة القدم والحصص والتدريب الشخصي. تابع إتاحة المواعيد والسعة وحالة الحجز والتحصيل مع فريق الاستقبال.",
     intro:
-      "الحجز وعد بخدمة في وقت محدد. يبدأ تنظيمه بتعريف الملعب أو الحصة أو موعد التدريب، ثم إتاحته وسعته، وينتهي بمتابعة الحضور والنتيجة والتحصيل وفق سياسة المؤسسة.",
+      "يستخدم فريق الاستقبال نرفد لإدارة حجوزات ملاعب البادل وكرة القدم، من التحقق من إتاحة الملعب وتأكيد الموعد إلى متابعة الحضور والتحصيل. ويحدد الفريق السعة حسب الخدمة، سواء كان الحجز لملعب كامل أو لمقعد في حصة جماعية أو لموعد تدريب شخصي.",
     sections: [
       {
         title: "عرّف المورد قبل فتح المواعيد",
@@ -58,6 +58,7 @@ export const solutions = [
       "من يضبط الإتاحة ومواعيد المدربين؟",
       "متى يصبح الحجز مؤكدًا؟",
       "ما قواعد الإلغاء والتأخر وعدم الحضور؟",
+      "إذا أُلغي حجز ملعب بعد تسجيل دفعة، كيف يراجع الفريق حالة الحجز والدفعة عند تسليم الوردية؟",
     ],
     limit:
       "وجود سجل تحصيل للحجز لا يعني تفعيل بوابة دفع إلكترونية. قواعد الإلغاء والتكامل مع خدمة دفع أو تقويم خارجي تحتاج إلى تقييم نطاقها.",
@@ -203,6 +204,8 @@ export const solutionOperatingGuides: Record<string, { question: string; text: s
     articles: [
       "gym-partial-payments-receivables",
       "gym-daily-sales-collections-report",
+      "club-cash-shift-reconciliation",
+      "shift-handover-pending-cases",
       "gym-pos-retail-sales-workflow",
       "gym-unidentified-payment-review",
       "gym-discount-approval-controls",
@@ -224,6 +227,8 @@ export const solutionOperatingGuides: Record<string, { question: string; text: s
     articles: [
       "club-branch-performance-comparison",
       "multi-branch-club-permissions",
+      "new-reception-staff-training",
+      "club-employee-access-offboarding",
       "weekly-club-operations-meeting",
       "gym-interbranch-stock-transfer",
     ],

@@ -1,4 +1,4 @@
-# Backlog — 2026-11-19
+# Backlog — 2026-11-26
 
 Ordered by expected buyer value per effort, using qualitative evidence; signups/hour cannot yet be estimated from this small baseline. No numeric search volume or ranking assumptions.
 
@@ -31,10 +31,11 @@ The owner-confirmed Saudi Keyword Planner export now supplies monthly estimates 
 
 ## Current follow-up
 
-- P1 — Recheck the 13 non-PASS URLs in [the complete November 19 inspection](reports/2026-11-19-metrics.json), especially `/articles`, `/contact`, branches and the annual-cost guide. They return 200 with intended canonicals and inbound links. No technical block found; no content-quality cause established.
-- P1 — Investigate consented GA4 page-view duplication without sending contact events. Current weekly rows unavailable; previous demo starts are not qualified requests. Owner confirmed Enhanced measurement Off.
-- P2 — Only branded `narfid` at global position 1.895 disclosed on November 19; no eligible position 8–20 query. Review November 26. Inspect IDS sitemap additions before considering any counter-page; query gains/publication dates are unverified.
+- P1 — Recheck `/articles`, `/contact`, branches, the annual-cost guide and the other nine NEUTRAL URLs in the [November 26 inspections](reports/2026-11-26-metrics.json). All return 200 with intended canonicals and inbound links. Page two now links directly to the canonical library and the branches solution provides paths to reception training and access offboarding. Review Google’s stored status after recrawl.
+- P1 — Investigate consented GA4 page-view duplication without sending contact events. The two weekly ranges returned no public rows. The owner previously confirmed Enhanced measurement Off. Keep qualified demos separate from analytics event counts.
+- P2 — Review `نظام حجز ملاعب بادل` and `/solutions/bookings` after recrawl. Google observed one Saudi impression at position 19 for the educational occupancy guide. The commercial solution now mentions court booking early and adds a cancelled-booking handover scenario. Check the page dimension again before interpreting movement or proposing a separate page. [Evidence](reports/2026-11-26-weekly-search.json).
+- P2 — Inspect the fourteen IDS URLs discovered November 19 if they overlap a measured opportunity. The November 26 sitemap sets had no changes and query gains remain unverified.
 - P3 — Actual answers/citations need an authorized answer provider; all 25 prompts remain unverified. Ahrefs would add backlink/organic difficulty evidence. Retain available Keyword Planner volumes.
-- Next weekly November 26; monthly map rebuild December 12.
+- Next weekly December 3. Monthly map rebuild December 12.
 
 No page deleted, redirected, unpublished, or repriced. The initial five inspected commercial search results are existing category product pages; this run uses the already-published operational examples instead of creating overlapping content.

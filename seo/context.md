@@ -1,6 +1,15 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-11-19. Last weekly run: 2026-11-19. Setup baseline: 2026-11-12.
+Last daily run: 2026-11-26. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+
+## Daily and weekly update — 2026-11-26
+
+- Updated the bookings solution for court operators and added a demo scenario for reviewing a cancelled booking and its payment at shift handover. Linked four existing operating guides from the point-of-sale and branches solutions. The article library’s second page links directly to the canonical first page. [Report](reports/2026-11-26.md).
+- Public crawl covered 72 sitemap URLs and 77 discovered pages. All returned 200, with two first-attempt transport failures that recovered immediately. The separate HTML check found real main content on all pages and no broken internal targets or fragments. [Crawl](reports/2026-11-26-health.json). No intervening product commits and the live annual catalog matched the November 19 check. [Facts](reports/2026-11-26-facts.json).
+- The owner restored the Google connection after a refresh failure. Fresh Search Console and GA4 reports succeeded. URL Inspection returned 59 PASS and 13 NEUTRAL across all 72 sitemap URLs, unchanged from November 19. [Google evidence](reports/2026-11-26-metrics.json).
+- In Saudi Arabia, `نظام حجز ملاعب بادل` had one impression and an average position of 19 for the court-occupancy guide. The bookings solution owns the commercial query in the keyword map. The [weekly query and page report](reports/2026-11-26-weekly-search.json) records the observed URL and the [keyword register](../.agents/skills/narfid-seo/references/keyword-opportunities.json) records the intent review. The next weekly check is due December 3 and the full map rebuild remains December 12.
+- Competitor sitemap URL sets were unchanged. [Snapshots](competitors/2026-11-26/). Assistant answers and backlink/organic difficulty data remain unavailable.
+- SEO Autopilot now runs daily at 09:00 Cairo time through the Codex automation attached to this chat.
 
 ## Daily and weekly update — 2026-11-19
 
@@ -71,7 +80,7 @@ Site: https://www.narfid.com
 Product: مزوّد تقني للمؤسسات الرياضية في السعودية، بمنصة تربط العضويات والاشتراكات والحجوزات والتحصيل والمبيعات والوجبات ومخزون المنتجات والفروع.
 Conversion: طلب عرض توضيحي مؤهل بعد متابعة الفريق؛ أحداث التواصل مؤشرات أولية فقط.
 Competitors: Gymtrics, IDS Fitness, AskFlow. Adjacent results: inyad and Sektura.
-Ship mode: commit and normal push to the current branch's upstream after checks, per `AGENTS.md`; verify the resulting public deployment. No recurring schedule created.
+Ship mode: commit and normal push to the current branch's upstream after checks, per `AGENTS.md`, and verify the resulting public deployment. Daily Codex schedule at 09:00 Cairo time.
 
 ## Product and claims
 

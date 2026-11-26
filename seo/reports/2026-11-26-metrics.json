@@ -1,0 +1,2054 @@
+{
+  "source": "Authorized production board APIs",
+  "checkedAt": "2026-11-26T13:11:47.409Z",
+  "results": {
+    "gscSaudi": {
+      "startedAt": "2026-11-26T13:08:57.467Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "pages": [
+          {
+            "ctr": 0,
+            "key": "https://www.narfid.com/articles/padel-court-occupancy-report",
+            "clicks": 0,
+            "position": 19,
+            "impressions": 1
+          }
+        ],
+        "trend": [
+          {
+            "ctr": 0,
+            "key": "2026-11-09",
+            "clicks": 0,
+            "position": 0,
+            "impressions": 0
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-10",
+            "clicks": 0,
+            "position": 7,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-11",
+            "clicks": 0,
+            "position": 10.666666666666666,
+            "impressions": 3
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-12",
+            "clicks": 0,
+            "position": 3,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-13",
+            "clicks": 0,
+            "position": 2,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-14",
+            "clicks": 0,
+            "position": 31.333333333333332,
+            "impressions": 3
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-15",
+            "clicks": 0,
+            "position": 6,
+            "impressions": 2
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-16",
+            "clicks": 0,
+            "position": 5,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-17",
+            "clicks": 0,
+            "position": 2,
+            "impressions": 3
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-18",
+            "clicks": 0,
+            "position": 19,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-19",
+            "clicks": 0,
+            "position": 5,
+            "impressions": 2
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-20",
+            "clicks": 0,
+            "position": 7,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-21",
+            "clicks": 0,
+            "position": 5,
+            "impressions": 3
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-22",
+            "clicks": 0,
+            "position": 2.75,
+            "impressions": 4
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-23",
+            "clicks": 0,
+            "position": 3,
+            "impressions": 1
+          },
+          {
+            "ctr": 0,
+            "key": "2026-11-24",
+            "clicks": 0,
+            "position": 10,
+            "impressions": 1
+          }
+        ],
+        "country": "sau",
+        "current": {
+          "ctr": 0,
+          "clicks": 0,
+          "position": 8.428571428571429,
+          "impressions": 28
+        },
+        "devices": [
+          {
+            "ctr": 0,
+            "key": "DESKTOP",
+            "clicks": 0,
+            "position": 16,
+            "impressions": 9
+          },
+          {
+            "ctr": 0,
+            "key": "MOBILE",
+            "clicks": 0,
+            "position": 4.842105263157895,
+            "impressions": 19
+          }
+        ],
+        "queries": [
+          {
+            "ctr": 0,
+            "key": "نظام حجز ملاعب بادل",
+            "clicks": 0,
+            "position": 19,
+            "impressions": 1
+          }
+        ],
+        "previous": null,
+        "fetchedAt": "2026-11-26T13:08:12.004Z",
+        "lastDataDate": "2026-11-24",
+        "currentPeriod": {
+          "endDate": "2026-11-25",
+          "startDate": "2026-10-29"
+        },
+        "previousPeriod": {
+          "endDate": "2026-10-28",
+          "startDate": "2026-10-01"
+        }
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gaHistorical": {
+      "startedAt": "2026-11-26T13:08:57.468Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "all",
+        "timeZone": "Asia/Riyadh",
+        "currentPeriod": {
+          "startDate": "2026-10-29",
+          "endDate": "2026-11-25"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-01",
+          "endDate": "2026-10-28"
+        },
+        "current": {
+          "users": 2,
+          "sessions": 7,
+          "views": 43
+        },
+        "previous": null,
+        "pages": [
+          {
+            "key": "/",
+            "value": 32
+          },
+          {
+            "key": "/articles",
+            "value": 6
+          },
+          {
+            "key": "/articles/club-employee-access-offboarding",
+            "value": 2
+          },
+          {
+            "key": "/articles/club-meal-pickup-handover",
+            "value": 2
+          },
+          {
+            "key": "/articles/club-data-export-exit-checklist",
+            "value": 1
+          }
+        ],
+        "channels": [
+          {
+            "key": "Direct",
+            "value": 7
+          }
+        ],
+        "events": [
+          {
+            "key": "page_view",
+            "value": 43
+          },
+          {
+            "key": "demo_request_start",
+            "value": 4
+          }
+        ],
+        "warnings": [],
+        "fetchedAt": "2026-11-26T13:08:58.167Z"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gaSaudi": {
+      "startedAt": "2026-11-26T13:08:57.468Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "sau",
+        "timeZone": "Asia/Riyadh",
+        "currentPeriod": {
+          "startDate": "2026-10-29",
+          "endDate": "2026-11-25"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-01",
+          "endDate": "2026-10-28"
+        },
+        "current": null,
+        "previous": null,
+        "pages": [],
+        "channels": [],
+        "events": [],
+        "warnings": [],
+        "fetchedAt": "2026-11-26T13:08:57.985Z"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gscAll": {
+      "startedAt": "2026-11-26T13:08:57.466Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "all",
+        "currentPeriod": {
+          "startDate": "2026-10-29",
+          "endDate": "2026-11-25"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-01",
+          "endDate": "2026-10-28"
+        },
+        "current": {
+          "clicks": 20,
+          "impressions": 94,
+          "ctr": 0.2127659574468085,
+          "position": 5.361702127659575
+        },
+        "previous": null,
+        "trend": [
+          {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0,
+            "key": "2026-11-09"
+          },
+          {
+            "clicks": 1,
+            "impressions": 3,
+            "ctr": 0.3333333333333333,
+            "position": 6.666666666666667,
+            "key": "2026-11-10"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 9,
+            "key": "2026-11-11"
+          },
+          {
+            "clicks": 6,
+            "impressions": 8,
+            "ctr": 0.75,
+            "position": 2.625,
+            "key": "2026-11-12"
+          },
+          {
+            "clicks": 7,
+            "impressions": 12,
+            "ctr": 0.5833333333333334,
+            "position": 1.9166666666666665,
+            "key": "2026-11-13"
+          },
+          {
+            "clicks": 1,
+            "impressions": 10,
+            "ctr": 0.1,
+            "position": 14.1,
+            "key": "2026-11-14"
+          },
+          {
+            "clicks": 1,
+            "impressions": 4,
+            "ctr": 0.25,
+            "position": 4.5,
+            "key": "2026-11-15"
+          },
+          {
+            "clicks": 1,
+            "impressions": 9,
+            "ctr": 0.1111111111111111,
+            "position": 4.333333333333334,
+            "key": "2026-11-16"
+          },
+          {
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 3.375,
+            "key": "2026-11-17"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 14.5,
+            "key": "2026-11-18"
+          },
+          {
+            "clicks": 1,
+            "impressions": 8,
+            "ctr": 0.125,
+            "position": 3.75,
+            "key": "2026-11-19"
+          },
+          {
+            "clicks": 2,
+            "impressions": 10,
+            "ctr": 0.2,
+            "position": 4.5,
+            "key": "2026-11-20"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 4.6,
+            "key": "2026-11-21"
+          },
+          {
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-22"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-23"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 7.333333333333333,
+            "key": "2026-11-24"
+          }
+        ],
+        "queries": [
+          {
+            "clicks": 14,
+            "impressions": 21,
+            "ctr": 0.6666666666666666,
+            "position": 1.9047619047619047,
+            "key": "narfid"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "نظام حجز ملاعب بادل"
+          }
+        ],
+        "pages": [
+          {
+            "clicks": 5,
+            "impressions": 24,
+            "ctr": 0.20833333333333334,
+            "position": 3.1666666666666665,
+            "key": "https://www.narfid.com/about"
+          },
+          {
+            "clicks": 4,
+            "impressions": 28,
+            "ctr": 0.14285714285714285,
+            "position": 5.892857142857143,
+            "key": "https://www.narfid.com/"
+          },
+          {
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1,
+            "position": 1.5,
+            "key": "https://www.narfid.com/articles/gym-unidentified-payment-review"
+          },
+          {
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1,
+            "position": 2.5,
+            "key": "https://www.narfid.com/articles/womens-club-operations-system"
+          },
+          {
+            "clicks": 2,
+            "impressions": 10,
+            "ctr": 0.2,
+            "position": 5.9,
+            "key": "https://www.narfid.com/solutions/bookings"
+          },
+          {
+            "clicks": 2,
+            "impressions": 7,
+            "ctr": 0.2857142857142857,
+            "position": 3.7142857142857144,
+            "key": "https://www.narfid.com/solutions/memberships"
+          },
+          {
+            "clicks": 2,
+            "impressions": 10,
+            "ctr": 0.2,
+            "position": 5.2,
+            "key": "https://www.narfid.com/solutions/point-of-sale"
+          },
+          {
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 2,
+            "key": "https://www.narfid.com/articles/academy-children-guardian-records"
+          },
+          {
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 6.5,
+            "key": "https://www.narfid.com/articles/academy-makeup-session-policy"
+          },
+          {
+            "clicks": 1,
+            "impressions": 4,
+            "ctr": 0.25,
+            "position": 4.75,
+            "key": "https://www.narfid.com/articles/academy-midterm-enrollment"
+          },
+          {
+            "clicks": 1,
+            "impressions": 5,
+            "ctr": 0.2,
+            "position": 2.8,
+            "key": "https://www.narfid.com/authors/nerved-team"
+          },
+          {
+            "clicks": 1,
+            "impressions": 9,
+            "ctr": 0.1111111111111111,
+            "position": 4,
+            "key": "https://www.narfid.com/pricing"
+          },
+          {
+            "clicks": 1,
+            "impressions": 7,
+            "ctr": 0.14285714285714285,
+            "position": 3.857142857142857,
+            "key": "https://www.narfid.com/solutions/kitchen-inventory"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4,
+            "key": "https://www.narfid.com/articles/academy-class-groups-capacity"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "https://www.narfid.com/articles/academy-parent-progress-update"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8,
+            "key": "https://www.narfid.com/articles/academy-player-group-transfer"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10,
+            "key": "https://www.narfid.com/articles/academy-substitute-coach-handover"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "https://www.narfid.com/articles/club-branch-performance-comparison"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8,
+            "key": "https://www.narfid.com/articles/club-cash-shift-reconciliation"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10,
+            "key": "https://www.narfid.com/articles/club-data-export-exit-checklist"
+          }
+        ],
+        "devices": [
+          {
+            "clicks": 17,
+            "impressions": 70,
+            "ctr": 0.24285714285714285,
+            "position": 4.271428571428571,
+            "key": "MOBILE"
+          },
+          {
+            "clicks": 3,
+            "impressions": 23,
+            "ctr": 0.13043478260869565,
+            "position": 8.782608695652174,
+            "key": "DESKTOP"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "TABLET"
+          }
+        ],
+        "fetchedAt": "2026-11-26T13:08:58.053Z",
+        "lastDataDate": "2026-11-24"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "/pricing": {
+      "startedAt": "2026-11-26T13:08:59.302Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/pricing",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-26T03:09:10Z",
+        "googleCanonical": "https://www.narfid.com/pricing",
+        "userCanonical": "https://www.narfid.com/pricing",
+        "inspectedAt": "2026-11-26T13:09:06.144Z"
+      },
+      "stale": null
+    },
+    "/": {
+      "startedAt": "2026-11-26T13:08:59.302Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-24T15:35:49Z",
+        "googleCanonical": "https://www.narfid.com/",
+        "userCanonical": "https://www.narfid.com/",
+        "inspectedAt": "2026-11-26T13:09:06.133Z"
+      },
+      "stale": null
+    },
+    "/articles": {
+      "startedAt": "2026-11-26T13:08:59.302Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:06.152Z"
+      },
+      "stale": null
+    },
+    "/contact": {
+      "startedAt": "2026-11-26T13:09:06.220Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/contact",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:12.937Z"
+      },
+      "stale": null
+    },
+    "/about": {
+      "startedAt": "2026-11-26T13:09:06.220Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/about",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-21T20:29:45Z",
+        "googleCanonical": "https://www.narfid.com/about",
+        "userCanonical": "https://www.narfid.com/about",
+        "inspectedAt": "2026-11-26T13:09:12.998Z"
+      },
+      "stale": null
+    },
+    "/technology-partnership": {
+      "startedAt": "2026-11-26T13:09:06.222Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/technology-partnership",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T02:28:27Z",
+        "googleCanonical": "https://www.narfid.com/technology-partnership",
+        "userCanonical": "https://www.narfid.com/technology-partnership",
+        "inspectedAt": "2026-11-26T13:09:13.397Z"
+      },
+      "stale": null
+    },
+    "/authors/nerved-team": {
+      "startedAt": "2026-11-26T13:09:13.051Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/authors/nerved-team",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-16T00:17:54Z",
+        "googleCanonical": "https://www.narfid.com/authors/nerved-team",
+        "userCanonical": "https://www.narfid.com/authors/nerved-team",
+        "inspectedAt": "2026-11-26T13:09:19.953Z"
+      },
+      "stale": null
+    },
+    "/visual-identity": {
+      "startedAt": "2026-11-26T13:09:12.993Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/visual-identity",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:19.999Z"
+      },
+      "stale": null
+    },
+    "/solutions/memberships": {
+      "startedAt": "2026-11-26T13:09:13.471Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/memberships",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-16T00:12:26Z",
+        "googleCanonical": "https://www.narfid.com/solutions/memberships",
+        "userCanonical": "https://www.narfid.com/solutions/memberships",
+        "inspectedAt": "2026-11-26T13:09:20.480Z"
+      },
+      "stale": null
+    },
+    "/solutions/point-of-sale": {
+      "startedAt": "2026-11-26T13:09:20.052Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/point-of-sale",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T07:52:00Z",
+        "googleCanonical": "https://www.narfid.com/solutions/point-of-sale",
+        "userCanonical": "https://www.narfid.com/solutions/point-of-sale",
+        "inspectedAt": "2026-11-26T13:09:26.868Z"
+      },
+      "stale": null
+    },
+    "/solutions/bookings": {
+      "startedAt": "2026-11-26T13:09:20.014Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/bookings",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T02:21:19Z",
+        "googleCanonical": "https://www.narfid.com/solutions/bookings",
+        "userCanonical": "https://www.narfid.com/solutions/bookings",
+        "inspectedAt": "2026-11-26T13:09:26.993Z"
+      },
+      "stale": null
+    },
+    "/solutions/kitchen-inventory": {
+      "startedAt": "2026-11-26T13:09:20.550Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/kitchen-inventory",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-16T00:24:20Z",
+        "googleCanonical": "https://www.narfid.com/solutions/kitchen-inventory",
+        "userCanonical": "https://www.narfid.com/solutions/kitchen-inventory",
+        "inspectedAt": "2026-11-26T13:09:27.287Z"
+      },
+      "stale": null
+    },
+    "/solutions/branches": {
+      "startedAt": "2026-11-26T13:09:26.931Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/branches",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:33.921Z"
+      },
+      "stale": null
+    },
+    "/articles/retail-inventory-for-sports-clubs": {
+      "startedAt": "2026-11-26T13:09:27.131Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/retail-inventory-for-sports-clubs",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-26T05:39:12Z",
+        "googleCanonical": "https://www.narfid.com/articles/retail-inventory-for-sports-clubs",
+        "userCanonical": "https://www.narfid.com/articles/retail-inventory-for-sports-clubs",
+        "inspectedAt": "2026-11-26T13:09:34.160Z"
+      },
+      "stale": null
+    },
+    "/articles/choose-sports-club-management-system": {
+      "startedAt": "2026-11-26T13:09:27.428Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:34.338Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-class-occupancy-report": {
+      "startedAt": "2026-11-26T13:09:33.968Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-class-occupancy-report",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-15T04:15:05Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-class-occupancy-report",
+        "userCanonical": "https://www.narfid.com/articles/gym-class-occupancy-report",
+        "inspectedAt": "2026-11-26T13:09:40.920Z"
+      },
+      "stale": null
+    },
+    "/articles/club-cash-shift-reconciliation": {
+      "startedAt": "2026-11-26T13:09:34.207Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-cash-shift-reconciliation",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T04:13:38Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-cash-shift-reconciliation",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:41.067Z"
+      },
+      "stale": null
+    },
+    "/articles/sports-bookings-capacity-guide": {
+      "startedAt": "2026-11-26T13:09:34.394Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/sports-bookings-capacity-guide",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:34:55Z",
+        "googleCanonical": "https://www.narfid.com/articles/sports-bookings-capacity-guide",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:41.314Z"
+      },
+      "stale": null
+    },
+    "/articles/club-data-migration-checklist": {
+      "startedAt": "2026-11-26T13:09:41.031Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-data-migration-checklist",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:47.740Z"
+      },
+      "stale": null
+    },
+    "/articles/annual-club-software-cost": {
+      "startedAt": "2026-11-26T13:09:41.120Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/annual-club-software-cost",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:47.870Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-software-demo-checklist": {
+      "startedAt": "2026-11-26T13:09:41.374Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-software-demo-checklist",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-16T11:49:00Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-software-demo-checklist",
+        "userCanonical": "https://www.narfid.com/articles/academy-software-demo-checklist",
+        "inspectedAt": "2026-11-26T13:09:48.437Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-children-guardian-records": {
+      "startedAt": "2026-11-26T13:09:47.803Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-children-guardian-records",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:10Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-children-guardian-records",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:54.616Z"
+      },
+      "stale": null
+    },
+    "/articles/visit-based-membership-packages": {
+      "startedAt": "2026-11-26T13:09:47.930Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/visit-based-membership-packages",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:23:44Z",
+        "googleCanonical": "https://www.narfid.com/articles/visit-based-membership-packages",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:54.729Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-reception-attendance-procedure": {
+      "startedAt": "2026-11-26T13:09:48.537Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-reception-attendance-procedure",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:09:55.373Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-member-retention-followup": {
+      "startedAt": "2026-11-26T13:09:54.689Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-member-retention-followup",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T22:21:59Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-member-retention-followup",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:01.531Z"
+      },
+      "stale": null
+    },
+    "/articles/womens-club-operations-system": {
+      "startedAt": "2026-11-26T13:09:54.782Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/womens-club-operations-system",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:58Z",
+        "googleCanonical": "https://www.narfid.com/articles/womens-club-operations-system",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:01.584Z"
+      },
+      "stale": null
+    },
+    "/articles/personal-training-schedule-control": {
+      "startedAt": "2026-11-26T13:09:55.432Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/personal-training-schedule-control",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:20:09Z",
+        "googleCanonical": "https://www.narfid.com/articles/personal-training-schedule-control",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:02.192Z"
+      },
+      "stale": null
+    },
+    "/articles/booking-cancellation-no-show-log": {
+      "startedAt": "2026-11-26T13:10:01.660Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/booking-cancellation-no-show-log",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:17:44Z",
+        "googleCanonical": "https://www.narfid.com/articles/booking-cancellation-no-show-log",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:08.474Z"
+      },
+      "stale": null
+    },
+    "/articles/padel-court-occupancy-report": {
+      "startedAt": "2026-11-26T13:10:01.666Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/padel-court-occupancy-report",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:24:43Z",
+        "googleCanonical": "https://www.narfid.com/articles/padel-court-occupancy-report",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:08.557Z"
+      },
+      "stale": null
+    },
+    "/articles/recurring-court-booking-control": {
+      "startedAt": "2026-11-26T13:10:02.255Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/recurring-court-booking-control",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:15:26Z",
+        "googleCanonical": "https://www.narfid.com/articles/recurring-court-booking-control",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:09.166Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-class-groups-capacity": {
+      "startedAt": "2026-11-26T13:10:08.548Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-class-groups-capacity",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T01:00:13Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-class-groups-capacity",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:15.305Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-partial-payments-receivables": {
+      "startedAt": "2026-11-26T13:10:08.621Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-partial-payments-receivables",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T04:54:59Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-partial-payments-receivables",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:15.453Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-daily-sales-collections-report": {
+      "startedAt": "2026-11-26T13:10:09.220Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-daily-sales-collections-report",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T00:49:22Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-daily-sales-collections-report",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:16.185Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-refund-approval-record": {
+      "startedAt": "2026-11-26T13:10:15.354Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-refund-approval-record",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:15:05Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-refund-approval-record",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:22.379Z"
+      },
+      "stale": null
+    },
+    "/articles/club-expense-approval-workflow": {
+      "startedAt": "2026-11-26T13:10:15.629Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-expense-approval-workflow",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:22.564Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-pos-retail-sales-workflow": {
+      "startedAt": "2026-11-26T13:10:16.238Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-pos-retail-sales-workflow",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:06:00Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-pos-retail-sales-workflow",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:23.596Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-stock-count-reorder": {
+      "startedAt": "2026-11-26T13:10:22.641Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-stock-count-reorder",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:33:07Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-stock-count-reorder",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:29.682Z"
+      },
+      "stale": null
+    },
+    "/articles/club-meal-production-planning": {
+      "startedAt": "2026-11-26T13:10:22.458Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-meal-production-planning",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:22:25Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-meal-production-planning",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:29.878Z"
+      },
+      "stale": null
+    },
+    "/articles/club-branch-performance-comparison": {
+      "startedAt": "2026-11-26T13:10:23.661Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-branch-performance-comparison",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:03:25Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-branch-performance-comparison",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:30.552Z"
+      },
+      "stale": null
+    },
+    "/articles/new-reception-staff-training": {
+      "startedAt": "2026-11-26T13:10:29.751Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/new-reception-staff-training",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:15:29Z",
+        "googleCanonical": "https://www.narfid.com/articles/new-reception-staff-training",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:36.803Z"
+      },
+      "stale": null
+    },
+    "/articles/shift-handover-pending-cases": {
+      "startedAt": "2026-11-26T13:10:29.927Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/shift-handover-pending-cases",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:34:17Z",
+        "googleCanonical": "https://www.narfid.com/articles/shift-handover-pending-cases",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:36.980Z"
+      },
+      "stale": null
+    },
+    "/articles/weekly-club-operations-meeting": {
+      "startedAt": "2026-11-26T13:10:30.684Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/weekly-club-operations-meeting",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:25:03Z",
+        "googleCanonical": "https://www.narfid.com/articles/weekly-club-operations-meeting",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:37.891Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-member-complaint-resolution": {
+      "startedAt": "2026-11-26T13:10:36.854Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-member-complaint-resolution",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:55Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-member-complaint-resolution",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:43.798Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-first-week-member-onboarding": {
+      "startedAt": "2026-11-26T13:10:37.030Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-first-week-member-onboarding",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:15:35Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-first-week-member-onboarding",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:43.903Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-inquiry-call-checklist": {
+      "startedAt": "2026-11-26T13:10:37.945Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-inquiry-call-checklist",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T00:00:43Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-inquiry-call-checklist",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:44.952Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-lead-source-conversion": {
+      "startedAt": "2026-11-26T13:10:43.957Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-lead-source-conversion",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:14:55Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-lead-source-conversion",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:50.774Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-trial-visit-conversion": {
+      "startedAt": "2026-11-26T13:10:43.921Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-trial-visit-conversion",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:11:57Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-trial-visit-conversion",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:50.876Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-referral-program-tracking": {
+      "startedAt": "2026-11-26T13:10:45.012Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-referral-program-tracking",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:35Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-referral-program-tracking",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:51.889Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-off-peak-offer-evaluation": {
+      "startedAt": "2026-11-26T13:10:50.823Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-off-peak-offer-evaluation",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:15:15Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-off-peak-offer-evaluation",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:57.627Z"
+      },
+      "stale": null
+    },
+    "/articles/sports-class-waitlist-procedure": {
+      "startedAt": "2026-11-26T13:10:50.940Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/sports-class-waitlist-procedure",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:57.764Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-substitute-coach-handover": {
+      "startedAt": "2026-11-26T13:10:51.941Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-substitute-coach-handover",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:13:59Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-substitute-coach-handover",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:10:58.738Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-parent-progress-update": {
+      "startedAt": "2026-11-26T13:10:57.693Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-parent-progress-update",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:06:08Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-parent-progress-update",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:04.565Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-makeup-session-policy": {
+      "startedAt": "2026-11-26T13:10:57.815Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-makeup-session-policy",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:31:49Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-makeup-session-policy",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:04.589Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-player-group-transfer": {
+      "startedAt": "2026-11-26T13:10:58.799Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-player-group-transfer",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T00:02:09Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-player-group-transfer",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:05.621Z"
+      },
+      "stale": null
+    },
+    "/articles/court-maintenance-booking-disruption": {
+      "startedAt": "2026-11-26T13:11:04.735Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/court-maintenance-booking-disruption",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:04:58Z",
+        "googleCanonical": "https://www.narfid.com/articles/court-maintenance-booking-disruption",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:11.653Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-locker-assignment-log": {
+      "startedAt": "2026-11-26T13:11:05.673Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-locker-assignment-log",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:12.505Z"
+      },
+      "stale": null
+    },
+    "/articles/academy-midterm-enrollment": {
+      "startedAt": "2026-11-26T13:11:04.734Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/academy-midterm-enrollment",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:30Z",
+        "googleCanonical": "https://www.narfid.com/articles/academy-midterm-enrollment",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:12.899Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-lost-property-register": {
+      "startedAt": "2026-11-26T13:11:11.700Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-lost-property-register",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:22:37Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-lost-property-register",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:18.802Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-stock-receiving-discrepancy": {
+      "startedAt": "2026-11-26T13:11:12.557Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-stock-receiving-discrepancy",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:24:47Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-stock-receiving-discrepancy",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:19.351Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-damaged-retail-stock": {
+      "startedAt": "2026-11-26T13:11:12.948Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-damaged-retail-stock",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T04:13:49Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-damaged-retail-stock",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:19.696Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-interbranch-stock-transfer": {
+      "startedAt": "2026-11-26T13:11:18.867Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-interbranch-stock-transfer",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:49Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-interbranch-stock-transfer",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:25.822Z"
+      },
+      "stale": null
+    },
+    "/articles/club-meal-pickup-handover": {
+      "startedAt": "2026-11-26T13:11:19.405Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-meal-pickup-handover",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-18T08:06:34Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-meal-pickup-handover",
+        "userCanonical": "https://www.narfid.com/articles/club-meal-pickup-handover",
+        "inspectedAt": "2026-11-26T13:11:26.245Z"
+      },
+      "stale": null
+    },
+    "/articles/club-meal-order-error-resolution": {
+      "startedAt": "2026-11-26T13:11:19.760Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-meal-order-error-resolution",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T00:49:32Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-meal-order-error-resolution",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:26.497Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-unidentified-payment-review": {
+      "startedAt": "2026-11-26T13:11:25.891Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-unidentified-payment-review",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:16:50Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-unidentified-payment-review",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:32.621Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-discount-approval-controls": {
+      "startedAt": "2026-11-26T13:11:26.295Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-discount-approval-controls",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:06:35Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-discount-approval-controls",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:33.107Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-member-record-deduplication": {
+      "startedAt": "2026-11-26T13:11:26.547Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-member-record-deduplication",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:17:23Z",
+        "googleCanonical": "https://www.narfid.com/articles/gym-member-record-deduplication",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:33.359Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-software-team-adoption": {
+      "startedAt": "2026-11-26T13:11:32.734Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-software-team-adoption",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:39.831Z"
+      },
+      "stale": null
+    },
+    "/articles/club-data-export-exit-checklist": {
+      "startedAt": "2026-11-26T13:11:33.158Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-data-export-exit-checklist",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:21:42Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-data-export-exit-checklist",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:39.927Z"
+      },
+      "stale": null
+    },
+    "/articles/club-employee-access-offboarding": {
+      "startedAt": "2026-11-26T13:11:33.421Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/club-employee-access-offboarding",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-10T01:45:13Z",
+        "googleCanonical": "https://www.narfid.com/articles/club-employee-access-offboarding",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:40.313Z"
+      },
+      "stale": null
+    },
+    "/articles/meal-entitlements-and-daily-kitchen": {
+      "startedAt": "2026-11-26T13:11:39.891Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/meal-entitlements-and-daily-kitchen",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:33:19Z",
+        "googleCanonical": "https://www.narfid.com/articles/meal-entitlements-and-daily-kitchen",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:46.978Z"
+      },
+      "stale": null
+    },
+    "/articles/membership-renewal-freeze-guide": {
+      "startedAt": "2026-11-26T13:11:39.990Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-09T23:04:23Z",
+        "googleCanonical": "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:46.831Z"
+      },
+      "stale": null
+    },
+    "/articles/multi-branch-club-permissions": {
+      "startedAt": "2026-11-26T13:11:40.361Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/multi-branch-club-permissions",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-26T13:11:47.257Z"
+      },
+      "stale": null
+    }
+  },
+  "indexingSummary": {
+    "sitemapUrls": 72,
+    "inspectionResults": 72,
+    "counts": {
+      "PASS": 59,
+      "NEUTRAL": 13
+    },
+    "unverified": [],
+    "interpretation": "Stored Google index status. NEUTRAL rows were unknown or discovered. The public crawl found no sitewide technical block."
+  },
+  "weeklySearchSource": "seo/reports/2026-11-26-weekly-search.json",
+  "weeklyAnalyticsSource": "seo/reports/2026-11-26-weekly-analytics.json"
+}

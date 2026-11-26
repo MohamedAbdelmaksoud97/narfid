@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-26T13:07:38.690Z",
+  "sourceCommit": "4bb5c59",
+  "commitsSincePreviousRun": [],
+  "source": "Live public server HTML compared with the checked November 19 catalog and current lib/landing-content.ts",
+  "pages": [
+    {
+      "url": "https://www.narfid.com/pricing",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/technology-partnership",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/solutions/memberships",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/solutions/bookings",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/solutions/point-of-sale",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/solutions/kitchen-inventory",
+      "status": 200,
+      "exactPreviousMatch": true
+    },
+    {
+      "url": "https://www.narfid.com/solutions/branches",
+      "status": 200,
+      "exactPreviousMatch": true
+    }
+  ],
+  "displayedAnnualPrices": [
+    {
+      "price": "١٬٨٠٠",
+      "present": true
+    },
+    {
+      "price": "٣٬٣٠٠",
+      "present": true
+    },
+    {
+      "price": "٤٬٢٠٠",
+      "present": true
+    },
+    {
+      "price": "٦٬٦٠٠",
+      "present": true
+    }
+  ]
+}

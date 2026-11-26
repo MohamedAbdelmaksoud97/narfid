@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-26",
   "baseline": {
     "keywords": "../../../../content/seo-campaign/keywords.json",
     "research": "../../../../content/seo-campaign/research-log.json",
@@ -9538,6 +9538,105 @@
       "pageChecks": [],
       "measurementSource": "seo/reports/2026-11-17-keyword-planner-sa.json",
       "decision": "حفظ قياسات العبارات الست عشرة كما صدّرها Keyword Planner، وربط خمس صيغ تجارية بوجهاتها القائمة كصيغ داعمة في خريطة الكلمات. قيمة المنافسة للإعلانات محفوظة في دليل القياس وتظل صعوبة SEO غير متاحة. ربط العبارات تحريري ويحتاج بحث نية النتائج قبل أي صفحة إضافية."
+    },
+    {
+      "id": "research-20261126-padel-booking-01",
+      "researchedAt": "2026-11-26",
+      "provider": "Search Console Search Analytics API and web search",
+      "market": "أداء الموقع في السعودية وفق فلتر SAU في Search Console. فحص صفحات النتائج ببحث ويب عام موجّه إلى السعودية.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "\"نظام حجز ملاعب بادل\" السعودية إدارة الملاعب برنامج",
+          "searchedAt": "2026-11-26",
+          "results": [
+            {
+              "title": "كيو",
+              "url": "https://kew.sa/for/padel/",
+              "inspection": {
+                "summary": "صفحة منتج لأصحاب الملاعب، تعرض تجربة اللاعب من رابط الحجز إلى التأكيد وتشرح المدد والدفع وسياسة الإلغاء.",
+                "status": "opened",
+                "checkedAt": "2026-11-26"
+              }
+            },
+            {
+              "title": "لامورا",
+              "url": "https://business.mylumora.net/ar/industries/padel-courts",
+              "inspection": {
+                "summary": "صفحة منتج تشرح جدول كل ملعب والحجز بالساعة والعربون وباقات التدريب وتقارير المبيعات. تعذر فتحها بالمستعرض البحثي ونجح طلب الصفحة مباشرة.",
+                "status": "opened",
+                "checkedAt": "2026-11-26"
+              }
+            },
+            {
+              "title": "Padel Booking",
+              "url": "https://bookpadelapp.com/",
+              "inspection": {
+                "summary": "صفحة تخاطب الإدارة واللاعبين، وتعرض حجز التطبيق والتحصيل في الملعب وتقارير الوردية.",
+                "status": "opened",
+                "checkedAt": "2026-11-26"
+              }
+            },
+            {
+              "title": "AskFlow",
+              "url": "https://askflow.sa/ar/padel-software",
+              "inspection": {
+                "summary": "صفحة منتج تبيّن تقويم الاستقبال، ونقل الحجوزات عند الصيانة وتسعير الذروة وتقسيم المدفوعات.",
+                "status": "opened",
+                "checkedAt": "2026-11-26"
+              }
+            },
+            {
+              "title": "WGTK",
+              "url": "https://wgtk.net/for/sports-courts",
+              "inspection": {
+                "summary": "صفحة حجز مواعيد بجدول إدارة للملاعب، تعرض إتاحة المواعيد ومددها لكل ملعب. حوّل رابط الفحص إلى مسار المنتج /b/for/sports-courts.",
+                "status": "opened",
+                "checkedAt": "2026-11-26"
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "كيو",
+          "url": "https://kew.sa/for/padel/",
+          "summary": "صفحة منتج لأصحاب الملاعب، تعرض تجربة اللاعب من رابط الحجز إلى التأكيد وتشرح المدد والدفع وسياسة الإلغاء.",
+          "status": "opened",
+          "checkedAt": "2026-11-26"
+        },
+        {
+          "title": "لامورا",
+          "url": "https://business.mylumora.net/ar/industries/padel-courts",
+          "summary": "صفحة منتج تشرح جدول كل ملعب والحجز بالساعة والعربون وباقات التدريب وتقارير المبيعات. تعذر فتحها بالمستعرض البحثي ونجح طلب الصفحة مباشرة.",
+          "status": "opened",
+          "checkedAt": "2026-11-26"
+        },
+        {
+          "title": "Padel Booking",
+          "url": "https://bookpadelapp.com/",
+          "summary": "صفحة تخاطب الإدارة واللاعبين، وتعرض حجز التطبيق والتحصيل في الملعب وتقارير الوردية.",
+          "status": "opened",
+          "checkedAt": "2026-11-26"
+        },
+        {
+          "title": "AskFlow",
+          "url": "https://askflow.sa/ar/padel-software",
+          "summary": "صفحة منتج تبيّن تقويم الاستقبال، ونقل الحجوزات عند الصيانة وتسعير الذروة وتقسيم المدفوعات.",
+          "status": "opened",
+          "checkedAt": "2026-11-26"
+        },
+        {
+          "title": "WGTK",
+          "url": "https://wgtk.net/for/sports-courts",
+          "summary": "صفحة حجز مواعيد بجدول إدارة للملاعب، تعرض إتاحة المواعيد ومددها لكل ملعب. حوّل رابط الفحص إلى مسار المنتج /b/for/sports-courts.",
+          "status": "opened",
+          "checkedAt": "2026-11-26"
+        }
+      ],
+      "measurementSource": "seo/reports/2026-11-26-weekly-search.json",
+      "decision": "ظهر دليل إشغال ملاعب البادل مرة واحدة في السعودية بمتوسط موضع 19 خلال 18–24 نوفمبر. معظم نتائج البحث المفحوصة صفحات حلول تجارية. حسّن ملاءمة صفحة الحجوزات القائمة للمدير الذي يختبر عمل الاستقبال. ترتيب نتائج البحث في Google السعودية لم يُفحص مباشرة."
     }
   ],
   "opportunities": [
@@ -10394,6 +10493,36 @@
       "decision": "new-article",
       "reason": "الجرد الحي شمل 58 منشورًا وثلاث مسودات. ظهرت فجوة في قياس الحضور الفعلي للحصص لا تغطيها خريطة العبارات الأساسية، فأُجري بحث جديد. التصنيف الفعلي هو إدارة المؤسسات الرياضية.",
       "reviewedAt": "2026-11-13",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261126-padel-booking-01",
+      "phrase": "نظام حجز ملاعب بادل",
+      "variants": [
+        "برنامج إدارة حجوزات ملاعب البادل"
+      ],
+      "audience": "مدير منشأة البادل ومسؤول الاستقبال",
+      "intent": "commercial",
+      "categoryKey": "academy-bookings",
+      "researchIds": [
+        "research-20261126-padel-booking-01"
+      ],
+      "demandEvidence": "ظهور سعودي واحد في Search Console على مقال الإشغال، بصفر نقرات ومتوسط موضع 19 خلال 18–24 نوفمبر. حجم البحث غير متاح.",
+      "competitionRationale": "النتائج المفحوصة تجمع بين صفحات بيع أنظمة للمنشآت وتجربة الحجز للاعب. صفحات المنتج توضح ما يراه اللاعب وكيف يتابع الموظف الموعد.",
+      "confidence": "متوسطة في وجود نية شراء نظام. الظهور الواحد لا يكفي للحكم على الطلب أو ثبات الموضع.",
+      "volume": null,
+      "difficulty": null,
+      "target": "/solutions/bookings",
+      "relatedExistingTargets": [
+        "/articles/padel-court-occupancy-report",
+        "/articles/booking-cancellation-no-show-log",
+        "/articles/shift-handover-pending-cases"
+      ],
+      "distinctValue": "اختبار تشغيلي في العرض يربط إلغاء حجز ملعب بعد تسجيل دفعة بمراجعة حالة الحجز والدفعة عند تسليم الوردية.",
+      "status": "assigned",
+      "decision": "update-existing",
+      "reason": "صفحة الحجوزات هي وجهة الشراء المعتمدة للصيغة القريبة. دليل الإشغال يخدم سؤال القياس، وتظل ملكية العبارة التجارية لصفحة الحل.",
+      "reviewedAt": "2026-11-26",
       "history": []
     }
   ]

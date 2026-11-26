@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-11-26T13:08:56.125Z",
+  "source": "Existing authorized read-only Google connection; GA4 weekly aggregates, public hostname and path filters",
+  "timeZone": "Asia/Riyadh",
+  "currentPeriod": {
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-25"
+  },
+  "previousPeriod": {
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-18"
+  },
+  "countries": {
+    "all": {
+      "reports": [
+        {
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "dimensionHeaders": [
+            {
+              "name": "eventName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "eventCount",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "dimensionHeaders": [
+            {
+              "name": "eventName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "eventCount",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        }
+      ],
+      "kind": "analyticsData#batchRunReports"
+    },
+    "sau": {
+      "reports": [
+        {
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "dimensionHeaders": [
+            {
+              "name": "eventName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "eventCount",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        },
+        {
+          "dimensionHeaders": [
+            {
+              "name": "eventName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "eventCount",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "metadata": {
+            "currencyCode": "SAR",
+            "timeZone": "Asia/Riyadh"
+          },
+          "kind": "analyticsData#runReport"
+        }
+      ],
+      "kind": "analyticsData#batchRunReports"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "checkedAt": "2026-11-26T13:10:49.072Z",
+  "source": "Search Console Search Analytics API through the existing read-only authorization, final web data",
+  "timeZone": "America/Los_Angeles",
+  "currentPeriod": {
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-24"
+  },
+  "previousPeriod": {
+    "startDate": "2026-11-11",
+    "endDate": "2026-11-17"
+  },
+  "countries": {
+    "all": {
+      "current": {
+        "clicks": 3,
+        "impressions": 35,
+        "ctr": 0.08571428571428572,
+        "position": 4.857142857142858
+      },
+      "previous": {
+        "clicks": 16,
+        "impressions": 56,
+        "ctr": 0.2857142857142857,
+        "position": 5.607142857142857
+      },
+      "queries": [
+        {
+          "keys": [
+            "narfid"
+          ],
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5,
+          "position": 2
+        },
+        {
+          "keys": [
+            "نظام حجز ملاعب بادل"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        }
+      ]
+    },
+    "sau": {
+      "current": {
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 5.769230769230769
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 11
+      },
+      "queries": [
+        {
+          "keys": [
+            "نظام حجز ملاعب بادل"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        }
+      ]
+    }
+  },
+  "sitemap": {
+    "path": "https://www.narfid.com/sitemap.xml",
+    "lastSubmitted": "2026-11-09T20:57:47.748Z",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "type": "sitemap",
+    "lastDownloaded": "2026-11-25T11:18:18.699Z",
+    "warnings": "0",
+    "errors": "0",
+    "contents": [
+      {
+        "type": "web",
+        "submitted": "72",
+        "indexed": "0"
+      },
+      {
+        "type": "image",
+        "submitted": "59",
+        "indexed": "0"
+      }
+    ]
+  },
+  "queryPageCheck": {
+    "country": "SAU",
+    "query": "نظام حجز ملاعب بادل",
+    "period": {
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-24"
+    },
+    "rows": [
+      {
+        "keys": [
+          "https://www.narfid.com/articles/padel-court-occupancy-report"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      }
+    ],
+    "responseAggregationType": "byPage"
+  },
+  "sitemapInterpretation": "Google last downloaded the sitemap on November 25 with 72 submitted web URLs and no warnings or errors. Use URL Inspection for indexing."
+}
