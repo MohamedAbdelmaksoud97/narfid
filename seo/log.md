@@ -1,5 +1,7 @@
 # Shipped SEO changes
 
+- 2026-11-27 — Restored the optional analytics consent panel on production Cloudflare prerenders. Added a build check for the [homepage](https://www.narfid.com/) and confirmed Google indexed the [branches solution](https://www.narfid.com/solutions/branches). See the [daily report](reports/2026-11-27.md).
+
 - 2026-11-26 — Updated the search titles of the [homepage](https://www.narfid.com/), [pricing](https://www.narfid.com/pricing), [memberships](https://www.narfid.com/solutions/memberships) and [point of sale](https://www.narfid.com/solutions/point-of-sale). See the [before/after titles and measurement baseline](reports/2026-11-26-search-titles.md).
 
 - 2026-11-26 — Daily and weekly. Updated the [bookings solution](https://www.narfid.com/solutions/bookings) for court operators and linked four published guides from [point of sale](https://www.narfid.com/solutions/point-of-sale) and [branches](https://www.narfid.com/solutions/branches). The [library’s second page](https://www.narfid.com/articles?page=2) now links back to `/articles`. Rechecked site health, annual prices, Google data and three competitor sitemaps. See the [weekly report](reports/2026-11-26.md).

@@ -1,4 +1,4 @@
-# Backlog — 2026-11-26
+# Backlog — 2026-11-27
 
 Ordered by expected buyer value per effort, using qualitative evidence; signups/hour cannot yet be estimated from this small baseline. No numeric search volume or ranking assumptions.
 
@@ -31,8 +31,8 @@ The owner-confirmed Saudi Keyword Planner export now supplies monthly estimates 
 
 ## Current follow-up
 
-- P1 — Recheck `/articles`, `/contact`, branches, the annual-cost guide and the other nine NEUTRAL URLs in the [November 26 inspections](reports/2026-11-26-metrics.json). All return 200 with intended canonicals and inbound links. Page two now links directly to the canonical library and the branches solution provides paths to reception training and access offboarding. Review Google’s stored status after recrawl.
-- P1 — Investigate consented GA4 page-view duplication without sending contact events. The two weekly ranges returned no public rows. The owner previously confirmed Enhanced measurement Off. Keep qualified demos separate from analytics event counts.
+- P1 — Recheck `/articles`, `/contact`, the annual-cost guide and the remaining NEUTRAL URLs. The November 27 sample confirmed the branches solution indexed, with a same-day crawl. [Inspection sample](reports/2026-11-27-metrics.json).
+- P1 — Review naturally collected, consented Saudi GA4 traffic after restoring the public consent panel. Investigate page-view duplication and source attribution with collection blocked during diagnostics. The owner previously confirmed Enhanced measurement Off. Record qualified demos from received inquiries. [November 27 report](reports/2026-11-27.md).
 - P2 — Review `نظام حجز ملاعب بادل` and `/solutions/bookings` after recrawl. Google observed one Saudi impression at position 19 for the educational occupancy guide. The commercial solution now mentions court booking early and adds a cancelled-booking handover scenario. Check the page dimension again before interpreting movement or proposing a separate page. [Evidence](reports/2026-11-26-weekly-search.json).
 - P2 — Inspect the fourteen IDS URLs discovered November 19 if they overlap a measured opportunity. The November 26 sitemap sets had no changes and query gains remain unverified.
 - P3 — Actual answers/citations need an authorized answer provider; all 25 prompts remain unverified. Ahrefs would add backlink/organic difficulty evidence. Retain available Keyword Planner volumes.

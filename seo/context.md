@@ -1,6 +1,12 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-11-26. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+Last daily run: 2026-11-27. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+
+## Daily update — 2026-11-27
+
+- Cloudflare’s public HTML was missing the optional analytics consent panel on the homepage, pricing, bookings, library and contact pages. The production prerender now uses the same GA4 measurement ID as the deployed Worker, and the build verifies consent markup on the production homepage. [Daily report](reports/2026-11-27.md).
+- Saudi Search Console returned 30 impressions and zero clicks, with final rows through November 25. GA4 returned no Saudi rows through November 26. URL Inspection confirmed indexing for the branches and bookings solutions. The library, contact and annual-cost guide remained unverified for indexing. [Google evidence](reports/2026-11-27-metrics.json).
+- The live crawl covered 72 sitemap URLs and 76 pages, all first-attempt 200. It found no broken internal targets or fragments. The previous page-one pagination alias is absent from the discovered link graph. The titles-only commit made no product or pricing changes. [Crawl](reports/2026-11-27-health.json).
 
 ## Daily and weekly update — 2026-11-26
 

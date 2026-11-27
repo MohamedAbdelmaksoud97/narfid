@@ -1,0 +1,319 @@
+{
+  "source": "Authorized production board APIs",
+  "checkedAt": "2026-11-27T11:48:24.826Z",
+  "results": {
+    "gscSaudi": {
+      "startedAt": "2026-11-27T11:47:47.441Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "sau",
+        "currentPeriod": {
+          "startDate": "2026-10-30",
+          "endDate": "2026-11-26"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-02",
+          "endDate": "2026-10-29"
+        },
+        "current": {
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 8.533333333333333
+        },
+        "previous": null,
+        "trend": [
+          {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0,
+            "key": "2026-11-09"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7,
+            "key": "2026-11-10"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10.666666666666666,
+            "key": "2026-11-11"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-12"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2,
+            "key": "2026-11-13"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 31.333333333333332,
+            "key": "2026-11-14"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6,
+            "key": "2026-11-15"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-16"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 2,
+            "key": "2026-11-17"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "2026-11-18"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-19"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7,
+            "key": "2026-11-20"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-21"
+          },
+          {
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 2.75,
+            "key": "2026-11-22"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-23"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10,
+            "key": "2026-11-24"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10,
+            "key": "2026-11-25"
+          }
+        ],
+        "queries": [
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "نظام حجز ملاعب بادل"
+          }
+        ],
+        "pages": [
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "https://www.narfid.com/articles/padel-court-occupancy-report"
+          }
+        ],
+        "devices": [
+          {
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 16,
+            "key": "DESKTOP"
+          },
+          {
+            "clicks": 0,
+            "impressions": 21,
+            "ctr": 0,
+            "position": 5.333333333333333,
+            "key": "MOBILE"
+          }
+        ],
+        "fetchedAt": "2026-11-27T11:47:48.862Z",
+        "lastDataDate": "2026-11-25"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gaSaudi": {
+      "startedAt": "2026-11-27T11:47:47.443Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "sau",
+        "timeZone": "Asia/Riyadh",
+        "currentPeriod": {
+          "startDate": "2026-10-30",
+          "endDate": "2026-11-26"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-02",
+          "endDate": "2026-10-29"
+        },
+        "current": null,
+        "previous": null,
+        "pages": [],
+        "channels": [],
+        "events": [],
+        "warnings": [],
+        "fetchedAt": "2026-11-27T11:47:48.789Z"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "/articles": {
+      "startedAt": "2026-11-27T11:47:49.386Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-27T11:47:57.080Z"
+      },
+      "stale": null
+    },
+    "/contact": {
+      "startedAt": "2026-11-27T11:47:56.557Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/contact",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-27T11:48:04.088Z"
+      },
+      "stale": null
+    },
+    "/solutions/branches": {
+      "startedAt": "2026-11-27T11:48:03.586Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/branches",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-27T04:19:49Z",
+        "googleCanonical": "https://www.narfid.com/solutions/branches",
+        "userCanonical": "https://www.narfid.com/solutions/branches",
+        "inspectedAt": "2026-11-27T11:48:11.115Z"
+      },
+      "stale": null
+    },
+    "/articles/annual-club-software-cost": {
+      "startedAt": "2026-11-27T11:48:10.598Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/annual-club-software-cost",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-11-27T11:48:18.308Z"
+      },
+      "stale": null
+    },
+    "/solutions/bookings": {
+      "startedAt": "2026-11-27T11:48:17.796Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/solutions/bookings",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-26T15:24:48Z",
+        "googleCanonical": "https://www.narfid.com/solutions/bookings",
+        "userCanonical": "https://www.narfid.com/solutions/bookings",
+        "inspectedAt": "2026-11-27T11:48:25.337Z"
+      },
+      "stale": null
+    }
+  },
+  "scope": "Saudi Arabia for Search Console and GA4 performance. URL Inspection sample of five submitted pages."
+}

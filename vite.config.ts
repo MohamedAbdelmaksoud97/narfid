@@ -6,6 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 import { cp, mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
 import { buildMarketingPacks } from "./scripts/build-marketing-packs";
+import { narfidGaMeasurementId } from "./lib/analytics/config.mjs";
 import type { PackedManifest } from "./lib/marketing/packed-archive";
 
 let packs: PackedManifest = {};
@@ -17,6 +18,9 @@ export default defineConfig(({ command, isPreview, mode }): UserConfig => {
     // Prerendering uses the build process, not the deployed Worker's bindings.
     process.env.SITE_INDEXING_ENABLED = String(mode === "production");
     process.env.NARFID_PRERENDER_PUBLIC = "true";
+    if (mode === "production") {
+      process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID = narfidGaMeasurementId;
+    }
   }
   return {
     resolve: {

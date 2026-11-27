@@ -1,4 +1,5 @@
 import { bindings, defineConfig, defineWorker } from "cf/config";
+import { narfidGaMeasurementId } from "./lib/analytics/config.mjs";
 
 export default defineConfig(({ isPreview, mode }) => ({
   accountId: "0109345bb46662a41365f2ffdbf57335",
@@ -27,7 +28,7 @@ export default defineConfig(({ isPreview, mode }) => ({
       SUPABASE_SECRET_KEY: bindings.secret(),
       NARFID_PUBLIC_REBUILD_HOOK: bindings.secret(),
       NEXT_PUBLIC_SITE_URL: bindings.text("https://www.narfid.com"),
-      NEXT_PUBLIC_GA_MEASUREMENT_ID: bindings.text("G-YRR3C0L5X9"),
+      NEXT_PUBLIC_GA_MEASUREMENT_ID: bindings.text(narfidGaMeasurementId),
       SITE_INDEXING_ENABLED: bindings.text(
         isPreview || mode === "migration" ? "false" : "true",
       ),
