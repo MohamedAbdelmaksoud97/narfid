@@ -1,6 +1,12 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-11-28. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+Last daily run: 2026-11-29. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+
+## Daily update — 2026-11-29
+
+- Added `/visual-identity` to the public analytics route list. The GA4 report already included this route, but its live page lacked the consent panel and its WhatsApp events could not dispatch. The production prerender verifier now checks consent markup across the full required public inventory. [Daily report](reports/2026-11-29.md).
+- Saudi Search Console recorded 30 impressions and zero clicks through November 26. GA4 returned no Saudi rows for November 1–28. URL Inspection confirmed the visual identity and contact pages were indexed. The article library was discovered, and Google reported the annual-cost guide URL as unknown in this sample. [Google evidence](reports/2026-11-29-metrics.json).
+- The 72 sitemap URLs and all 76 discovered pages returned HTTP 200 on the first attempt. Live pricing matched the four approved annual prices. The only commit since yesterday's report added a private referrer policy and changed no commercial claims. [Crawl](reports/2026-11-29-health.json).
 
 ## Daily update — 2026-11-28
 

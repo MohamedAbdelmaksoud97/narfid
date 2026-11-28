@@ -49,11 +49,11 @@ for (const path of required) {
   assert.ok(/<meta name="description" content="[^"]+"/.test(html), `Missing description: ${path}`);
   const robots = html.match(/<meta name="robots" content="([^"]+)"/)?.[1];
   assert.ok(robots && (indexable ? !robots.includes("noindex") : robots.includes("noindex")), `Wrong indexing policy: ${path}`);
-  if (path === "/" && indexable) {
+  if (indexable) {
     assert.match(
       html,
       /<aside[^>]+class="analytics-consent"/,
-      "Analytics consent is missing from the production homepage",
+      `Analytics consent is missing from the production prerender: ${path}`,
     );
   }
   if (articles.some((article) => path === `/articles/${article.slug}`)) {
