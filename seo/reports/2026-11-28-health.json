@@ -1,0 +1,574 @@
+{
+  "checkedAt": "2026-11-28T10:33:32.616Z",
+  "source": "https://www.narfid.com",
+  "sitemapUrls": 72,
+  "discoveredPages": 76,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /board\nDisallow: /login\nDisallow: /api/\n\nSitemap: https://www.narfid.com/sitemap.xml\n",
+  "checks": {
+    "allFinal200": true,
+    "allFirstAttempt200": true,
+    "allSitemapCanonicalSelf": true,
+    "allIndexable": true,
+    "allExistingSchemasValid": true,
+    "allSitemapLinked": true
+  },
+  "transientFailures": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [
+    {
+      "value": "أدلة عملية من فريق نرفد لإدارة الاشتراكات والحجوزات ونقاط البيع والوجبات والمخزون والفروع واختيار النظام المناسب.",
+      "paths": [
+        "/articles",
+        "/articles?page=2",
+        "/articles?page=3",
+        "/articles?page=4",
+        "/articles?page=5"
+      ]
+    }
+  ],
+  "contentAudit": {
+    "checkedAt": "2026-11-28T10:33:39.575Z",
+    "pages": 76,
+    "sitemapUrls": 72,
+    "internalTargets": 77,
+    "fragmentLinks": 366,
+    "p95ms": 395,
+    "maxMs": 602,
+    "transportRetries": [],
+    "issues": []
+  },
+  "routes": [
+    {
+      "url": "https://www.narfid.com/",
+      "status": 200,
+      "canonical": "https://www.narfid.com",
+      "depth": 0,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/articles",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/pricing",
+      "status": 200,
+      "canonical": "https://www.narfid.com/pricing",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/about",
+      "status": 200,
+      "canonical": "https://www.narfid.com/about",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/contact",
+      "status": 200,
+      "canonical": "https://www.narfid.com/contact",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/technology-partnership",
+      "status": 200,
+      "canonical": "https://www.narfid.com/technology-partnership",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/visual-identity",
+      "status": 200,
+      "canonical": "https://www.narfid.com/visual-identity",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/authors/nerved-team",
+      "status": 200,
+      "canonical": "https://www.narfid.com/authors/nerved-team",
+      "depth": 2,
+      "inboundPages": 60
+    },
+    {
+      "url": "https://www.narfid.com/solutions/memberships",
+      "status": 200,
+      "canonical": "https://www.narfid.com/solutions/memberships",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/solutions/bookings",
+      "status": 200,
+      "canonical": "https://www.narfid.com/solutions/bookings",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/solutions/point-of-sale",
+      "status": 200,
+      "canonical": "https://www.narfid.com/solutions/point-of-sale",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/solutions/kitchen-inventory",
+      "status": 200,
+      "canonical": "https://www.narfid.com/solutions/kitchen-inventory",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/solutions/branches",
+      "status": 200,
+      "canonical": "https://www.narfid.com/solutions/branches",
+      "depth": 1,
+      "inboundPages": 75
+    },
+    {
+      "url": "https://www.narfid.com/articles/retail-inventory-for-sports-clubs",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/retail-inventory-for-sports-clubs",
+      "depth": 2,
+      "inboundPages": 8
+    },
+    {
+      "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/choose-sports-club-management-system",
+      "depth": 3,
+      "inboundPages": 5
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-class-occupancy-report",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-class-occupancy-report",
+      "depth": 1,
+      "inboundPages": 33
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-cash-shift-reconciliation",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-cash-shift-reconciliation",
+      "depth": 2,
+      "inboundPages": 7
+    },
+    {
+      "url": "https://www.narfid.com/articles/sports-bookings-capacity-guide",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/sports-bookings-capacity-guide",
+      "depth": 3,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-data-migration-checklist",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-data-migration-checklist",
+      "depth": 2,
+      "inboundPages": 6
+    },
+    {
+      "url": "https://www.narfid.com/articles/annual-club-software-cost",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/annual-club-software-cost",
+      "depth": 2,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-software-demo-checklist",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-software-demo-checklist",
+      "depth": 3,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-children-guardian-records",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-children-guardian-records",
+      "depth": 2,
+      "inboundPages": 8
+    },
+    {
+      "url": "https://www.narfid.com/articles/visit-based-membership-packages",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/visit-based-membership-packages",
+      "depth": 2,
+      "inboundPages": 7
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-reception-attendance-procedure",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-reception-attendance-procedure",
+      "depth": 2,
+      "inboundPages": 12
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-member-retention-followup",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-member-retention-followup",
+      "depth": 2,
+      "inboundPages": 12
+    },
+    {
+      "url": "https://www.narfid.com/articles/womens-club-operations-system",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/womens-club-operations-system",
+      "depth": 2,
+      "inboundPages": 11
+    },
+    {
+      "url": "https://www.narfid.com/articles/personal-training-schedule-control",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/personal-training-schedule-control",
+      "depth": 2,
+      "inboundPages": 4
+    },
+    {
+      "url": "https://www.narfid.com/articles/booking-cancellation-no-show-log",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/booking-cancellation-no-show-log",
+      "depth": 2,
+      "inboundPages": 8
+    },
+    {
+      "url": "https://www.narfid.com/articles/padel-court-occupancy-report",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/padel-court-occupancy-report",
+      "depth": 2,
+      "inboundPages": 10
+    },
+    {
+      "url": "https://www.narfid.com/articles/recurring-court-booking-control",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/recurring-court-booking-control",
+      "depth": 2,
+      "inboundPages": 7
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-class-groups-capacity",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-class-groups-capacity",
+      "depth": 2,
+      "inboundPages": 11
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-partial-payments-receivables",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-partial-payments-receivables",
+      "depth": 2,
+      "inboundPages": 4
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-daily-sales-collections-report",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-daily-sales-collections-report",
+      "depth": 2,
+      "inboundPages": 11
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-refund-approval-record",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-refund-approval-record",
+      "depth": 2,
+      "inboundPages": 9
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-expense-approval-workflow",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-expense-approval-workflow",
+      "depth": 2,
+      "inboundPages": 7
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-pos-retail-sales-workflow",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-pos-retail-sales-workflow",
+      "depth": 2,
+      "inboundPages": 10
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-meal-production-planning",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-meal-production-planning",
+      "depth": 2,
+      "inboundPages": 6
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-stock-count-reorder",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-stock-count-reorder",
+      "depth": 2,
+      "inboundPages": 8
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-branch-performance-comparison",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-branch-performance-comparison",
+      "depth": 2,
+      "inboundPages": 7
+    },
+    {
+      "url": "https://www.narfid.com/articles/new-reception-staff-training",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/new-reception-staff-training",
+      "depth": 2,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/shift-handover-pending-cases",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/shift-handover-pending-cases",
+      "depth": 2,
+      "inboundPages": 4
+    },
+    {
+      "url": "https://www.narfid.com/articles/weekly-club-operations-meeting",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/weekly-club-operations-meeting",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-member-complaint-resolution",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-member-complaint-resolution",
+      "depth": 3,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-first-week-member-onboarding",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-first-week-member-onboarding",
+      "depth": 2,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-inquiry-call-checklist",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-inquiry-call-checklist",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-trial-visit-conversion",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-trial-visit-conversion",
+      "depth": 3,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-lead-source-conversion",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-lead-source-conversion",
+      "depth": 3,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-referral-program-tracking",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-referral-program-tracking",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-off-peak-offer-evaluation",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-off-peak-offer-evaluation",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/sports-class-waitlist-procedure",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/sports-class-waitlist-procedure",
+      "depth": 2,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-substitute-coach-handover",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-substitute-coach-handover",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-parent-progress-update",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-parent-progress-update",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-makeup-session-policy",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-makeup-session-policy",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-player-group-transfer",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-player-group-transfer",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/academy-midterm-enrollment",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/academy-midterm-enrollment",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/court-maintenance-booking-disruption",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/court-maintenance-booking-disruption",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-locker-assignment-log",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-locker-assignment-log",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-lost-property-register",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-lost-property-register",
+      "depth": 3,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-stock-receiving-discrepancy",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-stock-receiving-discrepancy",
+      "depth": 2,
+      "inboundPages": 3
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-damaged-retail-stock",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-damaged-retail-stock",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-interbranch-stock-transfer",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-interbranch-stock-transfer",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-meal-pickup-handover",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-meal-pickup-handover",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-meal-order-error-resolution",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-meal-order-error-resolution",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-unidentified-payment-review",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-unidentified-payment-review",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-discount-approval-controls",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-discount-approval-controls",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-member-record-deduplication",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-member-record-deduplication",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-software-team-adoption",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/gym-software-team-adoption",
+      "depth": 2,
+      "inboundPages": 4
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-data-export-exit-checklist",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-data-export-exit-checklist",
+      "depth": 1,
+      "inboundPages": 33
+    },
+    {
+      "url": "https://www.narfid.com/articles/club-employee-access-offboarding",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/club-employee-access-offboarding",
+      "depth": 1,
+      "inboundPages": 34
+    },
+    {
+      "url": "https://www.narfid.com/articles/meal-entitlements-and-daily-kitchen",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/meal-entitlements-and-daily-kitchen",
+      "depth": 3,
+      "inboundPages": 5
+    },
+    {
+      "url": "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+      "depth": 3,
+      "inboundPages": 6
+    },
+    {
+      "url": "https://www.narfid.com/articles/multi-branch-club-permissions",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles/multi-branch-club-permissions",
+      "depth": 2,
+      "inboundPages": 8
+    },
+    {
+      "url": "https://www.narfid.com/articles?page=2",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles?page=2",
+      "depth": 2,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles?page=3",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles?page=3",
+      "depth": 3,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles?page=4",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles?page=4",
+      "depth": 4,
+      "inboundPages": 2
+    },
+    {
+      "url": "https://www.narfid.com/articles?page=5",
+      "status": 200,
+      "canonical": "https://www.narfid.com/articles?page=5",
+      "depth": 5,
+      "inboundPages": 1
+    }
+  ]
+}

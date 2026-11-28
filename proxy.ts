@@ -73,8 +73,10 @@ export async function proxy(request: NextRequest) {
     path.startsWith("/media/articles/")
   ) {
     const response = await updateSession(request);
-    if (!path.startsWith("/media/articles/"))
+    if (!path.startsWith("/media/articles/")) {
       response.headers.set("X-Robots-Tag", "noindex, nofollow");
+      response.headers.set("Referrer-Policy", "no-referrer");
+    }
     return response;
   }
   return NextResponse.next();

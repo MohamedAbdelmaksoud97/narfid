@@ -1,6 +1,12 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-11-27. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+Last daily run: 2026-11-28. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+
+## Daily update — 2026-11-28
+
+- Login and board responses tell browsers to omit the referring URL. A browser test reproduced the login URL reaching the public document as its referrer. Collection was intercepted during diagnostics. [Daily report](reports/2026-11-28.md).
+- Saudi Search Console reported 30 impressions and zero clicks through November 26. GA4 returned no Saudi rows through November 27. URL Inspection confirmed `/contact` indexed. Google recognized the library and annual-cost guide and had yet to index them in this sample. [Google evidence](reports/2026-11-28-metrics.json).
+- Crawled 72 sitemap URLs and 76 discovered pages. Each returned 200 at the first attempt. The HTML check covered 77 targets and 366 fragment links. The GA4 prerender change revised collection startup and left the approved commercial offer intact. [Crawl](reports/2026-11-28-health.json).
 
 ## Daily update — 2026-11-27
 

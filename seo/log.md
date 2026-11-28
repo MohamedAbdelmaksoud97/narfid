@@ -1,5 +1,7 @@
 # Shipped SEO changes
 
+- 2026-11-28 — Added a browser referrer policy for the [login page](https://www.narfid.com/login) and board responses. Google confirmed indexing of the [contact page](https://www.narfid.com/contact). See the [daily report](reports/2026-11-28.md).
+
 - 2026-11-27 — Restored the optional analytics consent panel on production Cloudflare prerenders. Added a build check for the [homepage](https://www.narfid.com/) and confirmed Google indexed the [branches solution](https://www.narfid.com/solutions/branches). See the [daily report](reports/2026-11-27.md).
 
 - 2026-11-26 — Updated the search titles of the [homepage](https://www.narfid.com/), [pricing](https://www.narfid.com/pricing), [memberships](https://www.narfid.com/solutions/memberships) and [point of sale](https://www.narfid.com/solutions/point-of-sale). See the [before/after titles and measurement baseline](reports/2026-11-26-search-titles.md).
