@@ -1,6 +1,13 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-11-29. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+Last daily run: 2026-12-01. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+
+## Daily update — 2026-12-01
+
+- Linked the published data migration checklist from pricing, where buyers review what to move and test before choosing a package. The guide already had a two-click path from home and now has a direct link from pricing. [Daily report](reports/2026-12-01.md).
+- Search Console returned 38 Saudi impressions and zero clicks through November 29. URL Inspection confirmed indexing for the article library, annual software-cost guide and contact page. GA4 returned no Saudi rows for November 3–30. [Google evidence](reports/2026-12-01-metrics.json).
+- The crawl checked 72 sitemap URLs and 76 public pages, all first-attempt 200. The four annual prices matched the current catalog. [Crawl and price evidence](reports/2026-12-01-health.json).
+- The Google tag still attempted to send the synthetic query string with the manual page-view call suppressed. Collection was intercepted. The software selection guide still uses launch-era pricing language, so its editorial refresh is queued. The 09:00 Cairo automation was already paused at the start of this manual run. Weekly review is due December 3 and the map rebuild December 12.
 
 ## Daily update — 2026-11-29
 

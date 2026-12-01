@@ -1,5 +1,7 @@
 # Shipped SEO changes
 
+- 2026-12-01 — Linked the [club data migration checklist](https://www.narfid.com/articles/club-data-migration-checklist) from [pricing](https://www.narfid.com/pricing) so buyers can plan a trial transfer before choosing a package. [Daily report](reports/2026-12-01.md).
+
 - 2026-11-29 — Enabled consented GA4 page views and WhatsApp click measurement on the [visual identity service page](https://www.narfid.com/visual-identity). Extended the production HTML check to all required public prerenders. See the [daily report](reports/2026-11-29.md).
 
 - 2026-11-28 — Added a browser referrer policy for the [login page](https://www.narfid.com/login) and board responses. Google confirmed indexing of the [contact page](https://www.narfid.com/contact). See the [daily report](reports/2026-11-28.md).
