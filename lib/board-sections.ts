@@ -7,6 +7,7 @@ import {
   Search,
   UsersRound,
   UserRoundSearch,
+  Telescope,
   Package,
   Wallet,
   PenTool,
@@ -37,6 +38,13 @@ export const boardSections = [
     icon: ListChecks,
     description:
       "خطة إطلاق نرفد وتطويرها، بمهام رئيسية وفرعية وتقدم محفوظ لكل خطوة.",
+  },
+  {
+    label: "استهداف العملاء",
+    href: "/board/prospects",
+    action: "استعرض المؤسسات المرشحة",
+    icon: Telescope,
+    description: "جهات مرشحة مرتبة حسب الافتتاح والملاءمة مع قنوات التواصل ومصادرها.",
   },
   {
     label: "العملاء المحتملون",
