@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-03T09:11:54.888Z",
+  "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+  "id": "2043a448-e4b9-44b3-8820-98bb8e11a45a",
+  "previousRevision": 10,
+  "publishedRevision": 12,
+  "changedParagraphs": 1,
+  "before": "عند استخدام قيمة شهرية للمقارنة، تحقق هل الفوترة شهرية فعلًا أم أن القيمة مجرد معادل لاشتراك سنوي. باقات نرفد المعروضة حاليًا مقترحات إطلاق سنوية، وتُحدد الضرائب وأي إعداد أو نطاق إضافي في عرض السعر النهائي.",
+  "after": "عند استخدام قيمة شهرية للمقارنة، تحقق هل الفوترة شهرية فعلًا أم أن القيمة مجرد معادل لاشتراك سنوي.  باقات نرفد الحالية بفوترة سنوية ، وتُحدد الضرائب وأي إعداد أو نطاق إضافي في عرض السعر النهائي. استخدم  دليل مقارنة تكلفة برنامج إدارة النادي  لمراجعة الاشتراك والتهيئة ونقل البيانات والتكاملات في عرض واحد.",
+  "addedContextLinks": [
+    "https://www.narfid.com/pricing",
+    "https://www.narfid.com/articles/annual-club-software-cost"
+  ],
+  "source": "Current public pricing, live article inventory, validated PATCH and existing publication API",
+  "contentValidation": "validateFields + validatePublication passed",
+  "publicationStatus": "published",
+  "publicRefresh": {
+    "status": "queued"
+  },
+  "verification": {
+    "checkedAt": "2026-12-03T09:12:03.639Z",
+    "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+    "status": 200,
+    "updatedText": true,
+    "oldText": false,
+    "contextLinks": [
+      {
+        "href": "/pricing",
+        "text": "باقات نرفد الحالية بفوترة سنوية"
+      },
+      {
+        "href": "/articles/annual-club-software-cost",
+        "text": "دليل مقارنة تكلفة برنامج إدارة النادي"
+      }
+    ],
+    "canonical": "https://www.narfid.com/articles/choose-sports-club-management-system",
+    "visualReview": {
+      "tool": "Computer Use browser",
+      "widths": [
+        390,
+        1440
+      ],
+      "result": "Updated paragraph and both contextual links visible and readable; no horizontal mobile overflow (document 375px within 390px viewport)."
+    },
+    "automaticBuild": {
+      "status": "stopped",
+      "outcome": "success",
+      "stoppedOn": "2026-12-03T09:11:53.821Z"
+    }
+  }
+}

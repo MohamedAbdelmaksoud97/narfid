@@ -1,6 +1,15 @@
 # SEO autopilot — narfid
 
-Last daily run: 2026-12-01. Last weekly run: 2026-11-26. Setup baseline: 2026-11-12.
+## Latest review — 2026-12-03
+
+- Current authorized inventory: 59 publications and 3 drafts. Sitemap 72 URLs, navigable HTML 76 pages. All returned 200 on first attempts; independent HTML audit checked 77 internal targets and 367 fragments without issues. [Health](reports/2026-12-03-health.json).
+- Google URL Inspection: 70 PASS, two NEUTRAL/unknown URLs (system-selection and reception guides). Both are technically available; cause unverified. [Evidence](reports/2026-12-03-metrics.json).
+- Weekly Search Console final web data, November 25–December 1 versus November 18–24: Saudi 16 impressions/1 click versus 13/0; global 33/1 versus 35/3. Saudi average page/query-aggregate position 5.25 versus 5.77; not a rank for a particular keyword. The disclosed weekly query `نفلد` has unverified intent. [Weekly search](reports/2026-12-03-weekly-search.json).
+- Board GA4 historical reads failed at Google. A later direct weekly read succeeded without rows for November 26–December 2 and November 19–25 in Saudi/global scopes. Qualified requests and SEO conversions remain unverified. [Weekly analytics](reports/2026-12-03-weekly-analytics.json).
+- Corrected the published buying guide to current annual billing and linked pricing/annual-cost comparison, with no product, price, slug, cover or publication-scope change. Recent code commits only added an internal growth review/prospects board. [Facts](reports/2026-12-03-facts.json) · [Article edit](reports/2026-12-03-article-change.json).
+- All three competitor sitemap sets unchanged. AI answers/citations and backlink/organic difficulty evidence remain unavailable. Next weekly December 10; monthly map rebuild December 12.
+
+Last daily run: 2026-12-03. Last weekly run: 2026-12-03. Setup baseline: 2026-11-12.
 
 ## Daily update — 2026-12-01
 

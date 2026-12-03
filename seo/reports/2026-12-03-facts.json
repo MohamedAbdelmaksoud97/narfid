@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-03T09:08:38.108Z",
+  "source": "Live pricing server HTML and current lib/landing-content.ts",
+  "status": 200,
+  "annualPrices": [
+    {
+      "price": "١٬٨٠٠",
+      "present": true
+    },
+    {
+      "price": "٣٬٣٠٠",
+      "present": true
+    },
+    {
+      "price": "٤٬٢٠٠",
+      "present": true
+    },
+    {
+      "price": "٦٬٦٠٠",
+      "present": true
+    }
+  ],
+  "commitsSinceLastRun": [
+    "f3c2a42",
+    "9919abb"
+  ],
+  "commercialChanges": "None. Growth review and protected sales prospects board only.",
+  "articleIssue": "choose-sports-club-management-system still described current annual plans as launch proposals before this correction."
+}

@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-03T09:04:37.648Z",
+  "source": "Search Console Search Analytics API through the existing read-only authorization, final web data",
+  "timeZone": "America/Los_Angeles",
+  "currentPeriod": {
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-01"
+  },
+  "previousPeriod": {
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-24"
+  },
+  "countries": {
+    "all": {
+      "current": {
+        "clicks": 1,
+        "impressions": 33,
+        "ctr": 0.030303030303030304,
+        "position": 5.090909090909091
+      },
+      "previous": {
+        "clicks": 3,
+        "impressions": 35,
+        "ctr": 0.08571428571428572,
+        "position": 4.857142857142858
+      },
+      "queries": [
+        {
+          "keys": [
+            "نفلد"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 7.5
+        }
+      ]
+    },
+    "sau": {
+      "current": {
+        "clicks": 1,
+        "impressions": 16,
+        "ctr": 0.0625,
+        "position": 5.25
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 5.769230769230769
+      },
+      "queries": [
+        {
+          "keys": [
+            "نفلد"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 7.5
+        }
+      ]
+    }
+  },
+  "sitemap": {
+    "error": "google_unavailable"
+  }
+}

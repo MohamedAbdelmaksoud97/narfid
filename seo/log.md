@@ -1,5 +1,7 @@
 # Shipped SEO changes
 
+- 2026-12-03 — Daily + weekly: corrected annual-billing wording in the [system-selection guide](https://www.narfid.com/articles/choose-sports-club-management-system) and added contextual pricing and cost-comparison links. Crawled 76 pages, inspected all 72 sitemap URLs (70 PASS), refreshed weekly Google data and diffed three unchanged competitor sitemaps. [Report](reports/2026-12-03.md).
+
 - 2026-12-01 — Linked the [club data migration checklist](https://www.narfid.com/articles/club-data-migration-checklist) from [pricing](https://www.narfid.com/pricing) so buyers can plan a trial transfer before choosing a package. [Daily report](reports/2026-12-01.md).
 
 - 2026-11-29 — Enabled consented GA4 page views and WhatsApp click measurement on the [visual identity service page](https://www.narfid.com/visual-identity). Extended the production HTML check to all required public prerenders. See the [daily report](reports/2026-11-29.md).

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-03",
   "baseline": {
     "keywords": "../../../../content/seo-campaign/keywords.json",
     "research": "../../../../content/seo-campaign/research-log.json",
@@ -9637,6 +9637,107 @@
       ],
       "measurementSource": "seo/reports/2026-11-26-weekly-search.json",
       "decision": "ظهر دليل إشغال ملاعب البادل مرة واحدة في السعودية بمتوسط موضع 19 خلال 18–24 نوفمبر. معظم نتائج البحث المفحوصة صفحات حلول تجارية. حسّن ملاءمة صفحة الحجوزات القائمة للمدير الذي يختبر عمل الاستقبال. ترتيب نتائج البحث في Google السعودية لم يُفحص مباشرة."
+    },
+    {
+      "id": "research-20261203-system-selection-facts-01",
+      "researchedAt": "2026-12-03",
+      "provider": "Web search and current authorized NARFID article inventory",
+      "market": "بحث ويب عام بالعربية موجّه إلى جمهور السعودية؛ ليس SERP سعوديًا مضبوطًا.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "كيفية اختيار برنامج إدارة نادي رياضي السعودية",
+          "searchedAt": "2026-12-03",
+          "results": [
+            {
+              "title": "برنامج إدارة نادٍ رياضي للاشتراكات والحصص — ARK47",
+              "url": "https://ark47.ai/ar/systems/gym",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-03",
+                "summary": "صفحة نظام يخصص الموقع ولوحة الأعضاء والباقات والحصص."
+              }
+            },
+            {
+              "title": "نظام إدارة الصالات الرياضية — AskFlow",
+              "url": "https://askflow.sa/ar/gym-software",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-03",
+                "summary": "صفحة منتج للعضويات والحصص والتحصيل وتشرح وظائف اختيار النظام."
+              }
+            },
+            {
+              "title": "أفضل نظام إدارة صالة رياضية في السعودية — AskFlow",
+              "url": "https://askflow.sa/ar/best/gym-management-software-saudi-arabia",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-03",
+                "summary": "دليل اختيار تجاري يعرض متطلبات السوق السعودي ومقارنة خيارات."
+              }
+            },
+            {
+              "title": "أفضل خمسة برامج عربية لإدارة الجيم — نظمك",
+              "url": "https://www.nozomak.com/articles/best-gym-management-software-saudi-arabia",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-03",
+                "summary": "مقارنة عدة برامج عربية حول دورة العضوية والحضور والتحصيل والفروع."
+              }
+            },
+            {
+              "title": "كيف تختار برنامج إدارة النادي الرياضي — GymSupervise",
+              "url": "https://www.gymsupervise.com/ar/blog/how-to-choose-gym-management-software",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-03",
+                "summary": "دليل شراء للأندية الصغيرة يتناول التكلفة والصلاحيات وتجربة الاستقبال والنقل."
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "برنامج إدارة نادٍ رياضي للاشتراكات والحصص — ARK47",
+          "url": "https://ark47.ai/ar/systems/gym",
+          "summary": "صفحة نظام يخصص الموقع ولوحة الأعضاء والباقات والحصص.",
+          "status": "opened",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "title": "نظام إدارة الصالات الرياضية — AskFlow",
+          "url": "https://askflow.sa/ar/gym-software",
+          "summary": "صفحة منتج للعضويات والحصص والتحصيل وتشرح وظائف اختيار النظام.",
+          "status": "opened",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "title": "أفضل نظام إدارة صالة رياضية في السعودية — AskFlow",
+          "url": "https://askflow.sa/ar/best/gym-management-software-saudi-arabia",
+          "summary": "دليل اختيار تجاري يعرض متطلبات السوق السعودي ومقارنة خيارات.",
+          "status": "opened",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "title": "أفضل خمسة برامج عربية لإدارة الجيم — نظمك",
+          "url": "https://www.nozomak.com/articles/best-gym-management-software-saudi-arabia",
+          "summary": "مقارنة عدة برامج عربية حول دورة العضوية والحضور والتحصيل والفروع.",
+          "status": "opened",
+          "checkedAt": "2026-12-03"
+        },
+        {
+          "title": "كيف تختار برنامج إدارة النادي الرياضي — GymSupervise",
+          "url": "https://www.gymsupervise.com/ar/blog/how-to-choose-gym-management-software",
+          "summary": "دليل شراء للأندية الصغيرة يتناول التكلفة والصلاحيات وتجربة الاستقبال والنقل.",
+          "status": "opened",
+          "checkedAt": "2026-12-03"
+        }
+      ],
+      "notes": [
+        "أول خمس صفحات تجارية وتحريرية ذات صلة فُتحت من نتائج الاسترجاع؛ ظهرت نتائج حكومية غير مرتبطة بالاختيار واستُبعدت من المقارنة.",
+        "المقال القائم يغطي السيناريو والنقل والتكامل؛ لا توجد إضافة مبررة لمقال مكرر. التعديل المختار يصحح وصف باقات نرفد الحالي ويربط العرض السنوي ودليل المقارنة من موضع القرار. لا ادعاء بأن معايير الاختيار غائبة عن المنافسين."
+      ]
     }
   ],
   "opportunities": [
@@ -10523,6 +10624,34 @@
       "decision": "update-existing",
       "reason": "صفحة الحجوزات هي وجهة الشراء المعتمدة للصيغة القريبة. دليل الإشغال يخدم سؤال القياس، وتظل ملكية العبارة التجارية لصفحة الحل.",
       "reviewedAt": "2026-11-26",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261203-system-selection-facts-01",
+      "phrase": "كيفية اختيار برنامج إدارة نادي رياضي السعودية",
+      "variants": [],
+      "audience": "مالك النادي ومدير العمليات في مرحلة اختيار نظام",
+      "intent": "commercial",
+      "categoryKey": "technology",
+      "researchIds": [
+        "research-20261203-system-selection-facts-01"
+      ],
+      "demandEvidence": "صفحات منتج وأدلة اختيار حاضرة في نتائج ويب عامة. لا حجم بحث ولا انطباعات مثبتة لهذه الصيغة. سجل المقال الحي أكد وجود نية الاختيار بالفعل.",
+      "competitionRationale": "العينة تشرح العضويات والحصص والتكلفة والصلاحيات. نحتفظ بالدليل القائم ونصحح معلومة الباقات الخاصة بنرفد بدل إنشاء مقارنة غير موثقة.",
+      "confidence": "متوسطة لملاءمة النية؛ الطلب العددي غير متاح.",
+      "volume": null,
+      "difficulty": null,
+      "target": "/articles/choose-sports-club-management-system",
+      "relatedExistingTargets": [
+        "/pricing",
+        "/articles/annual-club-software-cost",
+        "/articles/club-data-migration-checklist"
+      ],
+      "distinctValue": "ربط اختبار التشغيل في المقال بعرض نرفد الحالي بفوترة سنوية وقائمة مقارنة التكلفة التي تفصل التهيئة والنقل والتكامل.",
+      "status": "assigned",
+      "decision": "update-existing",
+      "reason": "الجرد الحي يتضمن 59 منشورًا وثلاث مسودات. الدليل القائم يجيب عن نية الاختيار؛ فقرة الباقات كانت لا تزال تسمي العرض مقترحات إطلاق، وصُححت مع رابطين سياقيين دون تغيير أسعار أو قدرات المنتج.",
+      "reviewedAt": "2026-12-03",
       "history": []
     }
   ]
