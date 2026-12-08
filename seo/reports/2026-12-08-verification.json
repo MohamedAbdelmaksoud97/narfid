@@ -112,5 +112,85 @@
       "matchesVisiblePublishedCards": true
     }
   ],
-  "deployment": "Pending the normal push and automatic build; tracked follow-up will record live verification."
+  "deployment": {
+    "source": "cf CLI builds get and direct production HTML/browser inspection",
+    "buildId": "21c74bd6-f58f-497e-af56-5186a55732ae",
+    "commit": "f7c59b2117efcc1c5f1e21a8a0d584f829e4c670",
+    "status": "stopped",
+    "outcome": "success",
+    "stoppedOn": "2026-12-08T13:34:03.739Z",
+    "publicCheckedAt": "2026-12-08T13:34:37.481Z",
+    "livePages": [
+      {
+        "path": "/articles",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles",
+        "collectionCount": 1,
+        "visibleCards": 12,
+        "itemsMatchVisibleCards": true
+      },
+      {
+        "path": "/articles?page=2",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles?page=2",
+        "collectionCount": 1,
+        "visibleCards": 12,
+        "itemsMatchVisibleCards": true
+      },
+      {
+        "path": "/articles?page=3",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles?page=3",
+        "collectionCount": 1,
+        "visibleCards": 12,
+        "itemsMatchVisibleCards": true
+      },
+      {
+        "path": "/articles?page=4",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles?page=4",
+        "collectionCount": 1,
+        "visibleCards": 12,
+        "itemsMatchVisibleCards": true
+      },
+      {
+        "path": "/articles?page=5",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles?page=5",
+        "collectionCount": 1,
+        "visibleCards": 11,
+        "itemsMatchVisibleCards": true
+      }
+    ],
+    "visualReview": [
+      {
+        "page": 1,
+        "width": 1440,
+        "cards": 12,
+        "overflow": false,
+        "h1": "معرفة تدعمخطوتك القادمة."
+      },
+      {
+        "page": 5,
+        "width": 1440,
+        "cards": 11,
+        "overflow": false,
+        "h1": "معرفة تدعمخطوتك القادمة."
+      },
+      {
+        "page": 1,
+        "width": 390,
+        "cards": 12,
+        "overflow": false,
+        "h1": "معرفة تدعمخطوتك القادمة."
+      },
+      {
+        "page": 5,
+        "width": 390,
+        "cards": 11,
+        "overflow": false,
+        "h1": "معرفة تدعمخطوتك القادمة."
+      }
+    ]
+  }
 }
