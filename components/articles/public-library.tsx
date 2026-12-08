@@ -18,6 +18,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { imageSrcSet, imageVariant } from "@/lib/articles/media";
 import { PublicFooter } from "@/components/public/public-page";
 import { publicationDate } from "@/lib/articles/dates";
+import { absoluteUrl, structuredJson } from "@/lib/seo";
 export async function PublicArticleLibrary({ page }: { page: number }) {
   const size = 12;
   const supabase = await publicClient();
@@ -33,8 +34,32 @@ export async function PublicArticleLibrary({ page }: { page: number }) {
   if (page > Math.max(1, Math.ceil((count ?? 0) / size)))
     redirect(`/articles?page=${Math.max(1, Math.ceil((count ?? 0) / size))}`);
   const articles = data as Publication[];
+  const libraryUrl = absoluteUrl(page > 1 ? `/articles?page=${page}` : "/articles");
+  // Describe this visible page, using the same published-only rows as the cards.
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": libraryUrl,
+    url: libraryUrl,
+    name: `مقالات إدارة المؤسسات الرياضية${page > 1 ? ` — صفحة ${page}` : ""}`,
+    inLanguage: "ar-SA",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: articles.length,
+      itemListElement: articles.map((article, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: article.title,
+        url: absoluteUrl(`/articles/${encodeURIComponent(article.slug)}`),
+      })),
+    },
+  };
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: structuredJson(schema) }}
+      />
       <PublicArticleHeader />
       <RefreshOnReturn />
       <main className="articles-public container">

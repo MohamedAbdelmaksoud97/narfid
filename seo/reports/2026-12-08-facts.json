@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-08T13:22:29.123Z",
+  "source": "Live pricing HTML and current lib/landing-content.ts; git log b99dd54..HEAD",
+  "status": 200,
+  "annualPrices": [
+    {
+      "price": "١٬٨٠٠",
+      "present": true
+    },
+    {
+      "price": "٣٬٣٠٠",
+      "present": true
+    },
+    {
+      "price": "٤٬٢٠٠",
+      "present": true
+    },
+    {
+      "price": "٦٬٦٠٠",
+      "present": true
+    }
+  ],
+  "commitsSinceLastRun": [],
+  "commercialChanges": "No intervening commits since the December 3 checkpoint. No product or pricing changes in this run."
+}

@@ -1,6 +1,14 @@
 # SEO autopilot — narfid
 
-## Latest review — 2026-12-03
+## Latest review — 2026-12-08
+
+- Daily scope: the last weekly review remains December 3 (next December 10); the full keyword map rebuild remains due December 12. No intervening commits since checkpoint `b99dd54` and no commercial changes. Live annual prices match the current catalog. [Facts](reports/2026-12-08-facts.json).
+- Live crawl: all 72 sitemap URLs and 76 discovered pages returned first-attempt 200, with self-canonicals, server content and inbound links. No missing titles/descriptions, duplicate titles, broken internal targets or fragments. [Health](reports/2026-12-08-health.json).
+- The owner restored expired/revoked Google authorization during this run. Fresh GSC November 10–December 7 (final daily rows through December 6): Saudi 64 impressions/1 click; global 157/21. The preceding window largely predates launch and cannot establish SEO uplift. GA4 reports 2 users, 7 Direct sessions, 43 views and 4 demo starts globally; Saudi and prior totals unavailable. Qualified inquiries remain unverified. URL Inspection confirms the library indexed; the selection guide is discovered but not indexed, while the reception guide remains unknown. Only these three URLs were inspected today. [Metrics](reports/2026-12-08-metrics.json).
+- Shipped the queued library schema enhancement: CollectionPage plus a page-specific ItemList generated from the same published-only rows as visible cards, with the existing JSON escaping helper. Preview lists and canonicals match across all five pages. No new articles, product claims or prices. [Report](reports/2026-12-08.md).
+- AI answer/citation and Ahrefs/backlink data remain unavailable. This run does not change automation settings.
+
+## Review — 2026-12-03
 
 - Current authorized inventory: 59 publications and 3 drafts. Sitemap 72 URLs, navigable HTML 76 pages. All returned 200 on first attempts; independent HTML audit checked 77 internal targets and 367 fragments without issues. [Health](reports/2026-12-03-health.json).
 - Google URL Inspection: 70 PASS, two NEUTRAL/unknown URLs (system-selection and reception guides). Both are technically available; cause unverified. [Evidence](reports/2026-12-03-metrics.json).
@@ -9,7 +17,7 @@
 - Corrected the published buying guide to current annual billing and linked pricing/annual-cost comparison, with no product, price, slug, cover or publication-scope change. Recent code commits only added an internal growth review/prospects board. [Facts](reports/2026-12-03-facts.json) · [Article edit](reports/2026-12-03-article-change.json).
 - All three competitor sitemap sets unchanged. AI answers/citations and backlink/organic difficulty evidence remain unavailable. Next weekly December 10; monthly map rebuild December 12.
 
-Last daily run: 2026-12-03. Last weekly run: 2026-12-03. Setup baseline: 2026-11-12.
+Last daily run: 2026-12-08. Last weekly run: 2026-12-03. Setup baseline: 2026-11-12.
 
 ## Daily update — 2026-12-01
 

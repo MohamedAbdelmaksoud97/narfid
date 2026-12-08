@@ -1,0 +1,901 @@
+{
+  "source": "Authorized production board APIs",
+  "checkedAt": "2026-12-08T13:26:09.417Z",
+  "results": {
+    "gaHistorical": {
+      "startedAt": "2026-12-08T13:26:00.233Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "all",
+        "timeZone": "Asia/Riyadh",
+        "currentPeriod": {
+          "startDate": "2026-11-10",
+          "endDate": "2026-12-07"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-13",
+          "endDate": "2026-11-09"
+        },
+        "current": {
+          "users": 2,
+          "sessions": 7,
+          "views": 43
+        },
+        "previous": null,
+        "pages": [
+          {
+            "key": "/",
+            "value": 32
+          },
+          {
+            "key": "/articles",
+            "value": 6
+          },
+          {
+            "key": "/articles/club-employee-access-offboarding",
+            "value": 2
+          },
+          {
+            "key": "/articles/club-meal-pickup-handover",
+            "value": 2
+          },
+          {
+            "key": "/articles/club-data-export-exit-checklist",
+            "value": 1
+          }
+        ],
+        "channels": [
+          {
+            "key": "Direct",
+            "value": 7
+          }
+        ],
+        "events": [
+          {
+            "key": "page_view",
+            "value": 43
+          },
+          {
+            "key": "demo_request_start",
+            "value": 4
+          }
+        ],
+        "warnings": [],
+        "fetchedAt": "2026-12-08T13:26:00.953Z"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gscAll": {
+      "startedAt": "2026-12-08T13:26:00.228Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "all",
+        "currentPeriod": {
+          "startDate": "2026-11-10",
+          "endDate": "2026-12-07"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-13",
+          "endDate": "2026-11-09"
+        },
+        "current": {
+          "clicks": 21,
+          "impressions": 157,
+          "ctr": 0.1337579617834395,
+          "position": 5.248407643312102
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        "trend": [
+          {
+            "clicks": 1,
+            "impressions": 3,
+            "ctr": 0.3333333333333333,
+            "position": 6.666666666666667,
+            "key": "2026-11-10"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 9,
+            "key": "2026-11-11"
+          },
+          {
+            "clicks": 6,
+            "impressions": 8,
+            "ctr": 0.75,
+            "position": 2.625,
+            "key": "2026-11-12"
+          },
+          {
+            "clicks": 7,
+            "impressions": 12,
+            "ctr": 0.5833333333333334,
+            "position": 1.9166666666666665,
+            "key": "2026-11-13"
+          },
+          {
+            "clicks": 1,
+            "impressions": 10,
+            "ctr": 0.1,
+            "position": 14.1,
+            "key": "2026-11-14"
+          },
+          {
+            "clicks": 1,
+            "impressions": 4,
+            "ctr": 0.25,
+            "position": 4.5,
+            "key": "2026-11-15"
+          },
+          {
+            "clicks": 1,
+            "impressions": 9,
+            "ctr": 0.1111111111111111,
+            "position": 4.333333333333334,
+            "key": "2026-11-16"
+          },
+          {
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 3.375,
+            "key": "2026-11-17"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 14.5,
+            "key": "2026-11-18"
+          },
+          {
+            "clicks": 1,
+            "impressions": 8,
+            "ctr": 0.125,
+            "position": 3.75,
+            "key": "2026-11-19"
+          },
+          {
+            "clicks": 2,
+            "impressions": 10,
+            "ctr": 0.2,
+            "position": 4.5,
+            "key": "2026-11-20"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 4.6,
+            "key": "2026-11-21"
+          },
+          {
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-22"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-23"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 7.333333333333333,
+            "key": "2026-11-24"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 7,
+            "key": "2026-11-25"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6.5,
+            "key": "2026-11-26"
+          },
+          {
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 4.25,
+            "key": "2026-11-27"
+          },
+          {
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 4.5,
+            "key": "2026-11-28"
+          },
+          {
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 4.428571428571429,
+            "key": "2026-11-29"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 2,
+            "key": "2026-11-30"
+          },
+          {
+            "clicks": 1,
+            "impressions": 7,
+            "ctr": 0.14285714285714285,
+            "position": 5.857142857142857,
+            "key": "2026-12-01"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 8.6,
+            "key": "2026-12-02"
+          },
+          {
+            "clicks": 0,
+            "impressions": 12,
+            "ctr": 0,
+            "position": 4.25,
+            "key": "2026-12-03"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 6.333333333333333,
+            "key": "2026-12-04"
+          },
+          {
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 2.5,
+            "key": "2026-12-05"
+          },
+          {
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 4.833333333333334,
+            "key": "2026-12-06"
+          }
+        ],
+        "queries": [
+          {
+            "clicks": 14,
+            "impressions": 21,
+            "ctr": 0.6666666666666666,
+            "position": 1.9047619047619047,
+            "key": "narfid"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "نظام حجز ملاعب بادل"
+          },
+          {
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 7.909090909090909,
+            "key": "نفلد"
+          }
+        ],
+        "pages": [
+          {
+            "clicks": 5,
+            "impressions": 56,
+            "ctr": 0.08928571428571429,
+            "position": 5.5,
+            "key": "https://www.narfid.com/"
+          },
+          {
+            "clicks": 5,
+            "impressions": 28,
+            "ctr": 0.17857142857142858,
+            "position": 3.5,
+            "key": "https://www.narfid.com/about"
+          },
+          {
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1,
+            "position": 1.5,
+            "key": "https://www.narfid.com/articles/gym-unidentified-payment-review"
+          },
+          {
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1,
+            "position": 2.5,
+            "key": "https://www.narfid.com/articles/womens-club-operations-system"
+          },
+          {
+            "clicks": 2,
+            "impressions": 12,
+            "ctr": 0.16666666666666666,
+            "position": 5.583333333333333,
+            "key": "https://www.narfid.com/solutions/bookings"
+          },
+          {
+            "clicks": 2,
+            "impressions": 10,
+            "ctr": 0.2,
+            "position": 5.6,
+            "key": "https://www.narfid.com/solutions/memberships"
+          },
+          {
+            "clicks": 2,
+            "impressions": 12,
+            "ctr": 0.16666666666666666,
+            "position": 5.5,
+            "key": "https://www.narfid.com/solutions/point-of-sale"
+          },
+          {
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 2,
+            "key": "https://www.narfid.com/articles/academy-children-guardian-records"
+          },
+          {
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 6.5,
+            "key": "https://www.narfid.com/articles/academy-makeup-session-policy"
+          },
+          {
+            "clicks": 1,
+            "impressions": 4,
+            "ctr": 0.25,
+            "position": 4.75,
+            "key": "https://www.narfid.com/articles/academy-midterm-enrollment"
+          },
+          {
+            "clicks": 1,
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "position": 4.166666666666666,
+            "key": "https://www.narfid.com/authors/nerved-team"
+          },
+          {
+            "clicks": 1,
+            "impressions": 10,
+            "ctr": 0.1,
+            "position": 4.1,
+            "key": "https://www.narfid.com/pricing"
+          },
+          {
+            "clicks": 1,
+            "impressions": 8,
+            "ctr": 0.125,
+            "position": 4.875,
+            "key": "https://www.narfid.com/solutions/kitchen-inventory"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4,
+            "key": "https://www.narfid.com/articles/academy-class-groups-capacity"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "https://www.narfid.com/articles/academy-parent-progress-update"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8,
+            "key": "https://www.narfid.com/articles/academy-player-group-transfer"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10,
+            "key": "https://www.narfid.com/articles/academy-substitute-coach-handover"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "https://www.narfid.com/articles/club-branch-performance-comparison"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 8.333333333333332,
+            "key": "https://www.narfid.com/articles/club-cash-shift-reconciliation"
+          },
+          {
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 5.454545454545454,
+            "key": "https://www.narfid.com/articles/club-data-export-exit-checklist"
+          }
+        ],
+        "devices": [
+          {
+            "clicks": 18,
+            "impressions": 125,
+            "ctr": 0.144,
+            "position": 4.5600000000000005,
+            "key": "MOBILE"
+          },
+          {
+            "clicks": 3,
+            "impressions": 30,
+            "ctr": 0.1,
+            "position": 8.1,
+            "key": "DESKTOP"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5.5,
+            "key": "TABLET"
+          }
+        ],
+        "fetchedAt": "2026-12-08T13:26:01.083Z",
+        "lastDataDate": "2026-12-06"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gaSaudi": {
+      "startedAt": "2026-12-08T13:26:00.237Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "sau",
+        "timeZone": "Asia/Riyadh",
+        "currentPeriod": {
+          "startDate": "2026-11-10",
+          "endDate": "2026-12-07"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-13",
+          "endDate": "2026-11-09"
+        },
+        "current": null,
+        "previous": null,
+        "pages": [],
+        "channels": [],
+        "events": [],
+        "warnings": [],
+        "fetchedAt": "2026-12-08T13:26:01.098Z"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "gscSaudi": {
+      "startedAt": "2026-12-08T13:26:00.232Z",
+      "status": 200,
+      "connected": true,
+      "error": null,
+      "code": null,
+      "report": {
+        "country": "sau",
+        "currentPeriod": {
+          "startDate": "2026-11-10",
+          "endDate": "2026-12-07"
+        },
+        "previousPeriod": {
+          "startDate": "2026-10-13",
+          "endDate": "2026-11-09"
+        },
+        "current": {
+          "clicks": 1,
+          "impressions": 64,
+          "ctr": 0.015625,
+          "position": 6.96875
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        "trend": [
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7,
+            "key": "2026-11-10"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10.666666666666666,
+            "key": "2026-11-11"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-12"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2,
+            "key": "2026-11-13"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 31.333333333333332,
+            "key": "2026-11-14"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6,
+            "key": "2026-11-15"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-16"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 2,
+            "key": "2026-11-17"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "2026-11-18"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-19"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7,
+            "key": "2026-11-20"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5,
+            "key": "2026-11-21"
+          },
+          {
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 2.75,
+            "key": "2026-11-22"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-11-23"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10,
+            "key": "2026-11-24"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10,
+            "key": "2026-11-25"
+          },
+          {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0,
+            "key": "2026-11-26"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1,
+            "key": "2026-11-27"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 4,
+            "key": "2026-11-28"
+          },
+          {
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 4.5,
+            "key": "2026-11-29"
+          },
+          {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0,
+            "key": "2026-11-30"
+          },
+          {
+            "clicks": 1,
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "position": 5.5,
+            "key": "2026-12-01"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 8.6,
+            "key": "2026-12-02"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 6.2,
+            "key": "2026-12-03"
+          },
+          {
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8,
+            "key": "2026-12-04"
+          },
+          {
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 3,
+            "key": "2026-12-05"
+          },
+          {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 5.4,
+            "key": "2026-12-06"
+          }
+        ],
+        "queries": [
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "نظام حجز ملاعب بادل"
+          },
+          {
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 7.909090909090909,
+            "key": "نفلد"
+          }
+        ],
+        "pages": [
+          {
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 7.909090909090909,
+            "key": "https://www.narfid.com/"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19,
+            "key": "https://www.narfid.com/articles/padel-court-occupancy-report"
+          }
+        ],
+        "devices": [
+          {
+            "clicks": 1,
+            "impressions": 50,
+            "ctr": 0.02,
+            "position": 5.4,
+            "key": "MOBILE"
+          },
+          {
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 12.923076923076923,
+            "key": "DESKTOP"
+          },
+          {
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8,
+            "key": "TABLET"
+          }
+        ],
+        "fetchedAt": "2026-12-08T13:26:01.129Z",
+        "lastDataDate": "2026-12-06"
+      },
+      "inspection": null,
+      "stale": null
+    },
+    "/articles": {
+      "startedAt": "2026-12-08T13:26:02.065Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles",
+        "verdict": "PASS",
+        "coverage": "تم إرسال الصفحة وتمت فهرستها",
+        "indexingState": "INDEXING_ALLOWED",
+        "robotsState": "ALLOWED",
+        "lastCrawlTime": "2026-11-30T21:15:07Z",
+        "googleCanonical": "https://www.narfid.com/articles",
+        "userCanonical": "https://www.narfid.com/articles",
+        "inspectedAt": "2026-12-08T13:26:08.952Z"
+      },
+      "stale": null
+    },
+    "/articles/choose-sports-club-management-system": {
+      "startedAt": "2026-12-08T13:26:02.061Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+        "verdict": "NEUTRAL",
+        "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-12-08T13:26:09.172Z"
+      },
+      "stale": null
+    },
+    "/articles/gym-reception-attendance-procedure": {
+      "startedAt": "2026-12-08T13:26:02.063Z",
+      "status": 200,
+      "connected": null,
+      "error": null,
+      "code": null,
+      "report": null,
+      "inspection": {
+        "url": "https://www.narfid.com/articles/gym-reception-attendance-procedure",
+        "verdict": "NEUTRAL",
+        "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "robotsState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "lastCrawlTime": null,
+        "googleCanonical": null,
+        "userCanonical": null,
+        "inspectedAt": "2026-12-08T13:26:09.304Z"
+      },
+      "stale": null
+    }
+  },
+  "initialAuthorizationFailure": {
+    "checkedAt": "2026-12-08T13:19:41.639Z",
+    "results": {
+      "gaSaudi": {
+        "status": 200,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": null
+      },
+      "gscSaudi": {
+        "status": 200,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": null
+      },
+      "gscAll": {
+        "status": 200,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": null
+      },
+      "gaHistorical": {
+        "status": 200,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": null
+      },
+      "/articles": {
+        "status": 409,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": "reconnect_required"
+      },
+      "/articles/choose-sports-club-management-system": {
+        "status": 409,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": "reconnect_required"
+      },
+      "/articles/gym-reception-attendance-procedure": {
+        "status": 409,
+        "error": "انتهى تفويض Google أو أُلغي. أعد ربط الحساب.",
+        "code": "reconnect_required"
+      }
+    }
+  },
+  "limitations": [
+    "Owner restored the existing read-only Google authorization during this run; all final reporting and inspection reads succeeded.",
+    "Search Console final daily rows run through December 6 although the requested window ends December 7. The prior comparison window largely predates launch; it is not a controlled measure of SEO uplift.",
+    "GA4 returned no Saudi or previous-period totals; no rows is not measured zero. Global demo starts and Direct sessions may include owner/test activity and do not establish qualified inquiries.",
+    "Only three URL inspections were repeated today; do not generalize them to all sitemap URLs.",
+    "No connected AI answer/citation or Ahrefs/backlink data provider."
+  ]
+}
