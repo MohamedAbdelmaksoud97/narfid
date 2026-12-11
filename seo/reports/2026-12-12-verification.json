@@ -1,0 +1,18 @@
+{
+  "codeCommit": "3a40399d3cf13b341bef4e9632affeea0348a5e3",
+  "cloudflareBuildId": "b56cf8f2-4228-4bc5-b88f-2b4303aaa4b6",
+  "cloudflareOutcome": "success",
+  "deployedVersion": "18642359-b89b-4e35-8a65-beb99d93f020",
+  "checkedAt": "2026-12-11T22:28:34.581Z",
+  "tool": "https://www.narfid.com/tools/padel-court-occupancy",
+  "sitemapUrls": 73,
+  "auditedPublicPages": 77,
+  "publicPagesReturning200OnFirstAttempt": 77,
+  "internalTargets": 78,
+  "fragmentLinks": 368,
+  "brokenLinks": 0,
+  "inboundFrom": ["/solutions/bookings", "/pricing", "/articles"],
+  "browserWidths": [390, 1440],
+  "browserChecks": ["Arabic and Persian numerals", "decimal hours", "weighted total", "zero available hours", "validation", "no horizontal overflow"],
+  "followUp": "The first live check detected that the tool path was absent from the Next.js proxy matcher and Search Console allowlist. The follow-up adds the exact path to both."
+}

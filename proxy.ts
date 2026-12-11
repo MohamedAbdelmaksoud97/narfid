@@ -95,6 +95,7 @@ export const config = {
     "/about",
     "/contact",
     "/technology-partnership",
+    "/tools/padel-court-occupancy",
     "/authors/:path*",
     "/robots.txt",
     "/sitemap.xml",

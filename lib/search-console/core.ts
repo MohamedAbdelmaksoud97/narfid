@@ -190,7 +190,7 @@ export function validateInspectionUrl(input: unknown) {
     throw new SearchConsoleError("الرابط غير صالح.");
   }
   const publicPath =
-    /^\/(?:articles(?:\/[^/]+)?|solutions\/[^/]+|pricing|about|contact|technology-partnership|visual-identity|authors\/nerved-team)?\/?$/;
+    /^\/(?:articles(?:\/[^/]+)?|solutions\/[^/]+|pricing|about|contact|technology-partnership|visual-identity|tools\/padel-court-occupancy|authors\/nerved-team)?\/?$/;
   if (
     url.origin !== new URL(SEARCH_SITE).origin ||
     url.username ||
