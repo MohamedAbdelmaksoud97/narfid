@@ -51,5 +51,64 @@
       }
     ],
     "conclusion": "The query-bearing page-view attempt persisted without the site manual event. The baseline recorded one request; the earlier duplicate count was not reproduced in this capture."
+  },
+  "externalMeasurementAttempts": [
+    {
+      "service": "Cloro ChatGPT via Firecrawl",
+      "promptId": "01",
+      "country": "SA",
+      "status": 504,
+      "recordsReturned": 0
+    },
+    {
+      "service": "DataForSEO backlinks summary via Firecrawl",
+      "target": "narfid.com",
+      "status": 504,
+      "recordsReturned": 0
+    }
+  ],
+  "deployment": {
+    "source": "cf CLI builds list, production HTML, and browser verification",
+    "buildId": "de45e92c-fc1b-4527-a7eb-778759ec506f",
+    "commit": "6b086af880f879741a4b7f5361ef59a58f11baa0",
+    "status": "stopped",
+    "outcome": "success",
+    "stoppedOn": "2026-12-11T20:28:42.143Z",
+    "checkedAt": "2026-12-11T20:29:32.634Z",
+    "livePages": [
+      {
+        "path": "/",
+        "status": 200,
+        "canonical": "https://www.narfid.com"
+      },
+      {
+        "path": "/pricing",
+        "status": 200,
+        "canonical": "https://www.narfid.com/pricing"
+      },
+      {
+        "path": "/articles/choose-sports-club-management-system",
+        "status": 200,
+        "canonical": "https://www.narfid.com/articles/choose-sports-club-management-system"
+      }
+    ],
+    "guideDepthFromHomeBefore": 3,
+    "guideReachableFromHomeInTwoClicks": true,
+    "browser": [
+      {
+        "environment": "live",
+        "width": 1440,
+        "pricingStatus": 200,
+        "destination": "/articles/choose-sports-club-management-system",
+        "overflow": false
+      },
+      {
+        "environment": "live",
+        "width": 390,
+        "pricingStatus": 200,
+        "destination": "/articles/choose-sports-club-management-system",
+        "overflow": false
+      }
+    ]
   }
 }

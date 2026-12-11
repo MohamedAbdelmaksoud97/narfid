@@ -46,4 +46,4 @@ All 25 assistant answers remain **not verified**: no authorized answer-provider 
 
 ## Check 2026-12-11
 
-All 25 answers remain **not verified** for ChatGPT, Perplexity and Google AI Overviews. Today's web results checked buying-guide intent only. The new pricing link helps readers reach the guide that owns prompt 02.
+All 25 answers remain **not verified** for ChatGPT, Perplexity and Google AI Overviews. The Cloro ChatGPT request for prompt 01 in Saudi Arabia timed out with HTTP 504 and returned no answer or citations. Today's web results checked buying-guide intent only. The new pricing link helps readers reach the guide that owns prompt 02.
