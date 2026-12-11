@@ -55,6 +55,13 @@ async function SolutionContent({ params }: Props) {
       <Suspense fallback={null}>
         <SolutionOperatingGuides solution={s.slug} />
       </Suspense>
+      {s.slug === "bookings" && (
+        <p>
+          إذا كنت تدير ملعب بادل، استخدم{" "}
+          <Link href="/tools/padel-court-occupancy">حاسبة نسبة إشغال ملاعب البادل</Link>{" "}
+          لمقارنة الذروة وخارجها بعد خصم ساعات الصيانة.
+        </p>
+      )}
       <Alert>
         <AlertTitle>نطاق واضح قبل الاتفاق</AlertTitle>
         <AlertDescription>{s.limit}</AlertDescription>

@@ -102,6 +102,11 @@ export default function PricingPage() {
         <ul>
           <li>راجع عدد الفروع والخدمات التي يعمل بها فريقك اليوم.</li>
           <li>
+            إذا كانت خدمتك حجز الملاعب، جرّب{" "}
+            <Link href="/tools/padel-court-occupancy">حاسبة إشغال ملاعب البادل</Link>{" "}
+            لتحديد فترات الحجز التي تريد مراجعتها في العرض.
+          </li>
+          <li>
             اختر مهمة يومية من عمل فريقك واطلب تنفيذها في العرض التوضيحي.
             تساعدك أمثلة{" "}
             <Link href="/articles/choose-sports-club-management-system">

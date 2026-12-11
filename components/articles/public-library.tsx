@@ -74,6 +74,11 @@ export async function PublicArticleLibrary({ page }: { page: number }) {
             عن التقنية، وإدارة المؤسسات الرياضية، وما يساعد فريقك على العمل
             بصورة أفضل.
           </p>
+          {page === 1 && (
+            <Link className="article-read-link" href="/tools/padel-court-occupancy">
+              حاسبة نسبة إشغال ملاعب البادل <ArrowUpLeft aria-hidden="true" />
+            </Link>
+          )}
         </header>
         {articles.length ? (
           <div className="articles-public-grid">

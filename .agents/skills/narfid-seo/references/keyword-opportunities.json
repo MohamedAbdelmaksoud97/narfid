@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-12",
   "baseline": {
     "keywords": "../../../../content/seo-campaign/keywords.json",
     "research": "../../../../content/seo-campaign/research-log.json",
@@ -9738,6 +9738,610 @@
         "أول خمس صفحات تجارية وتحريرية ذات صلة فُتحت من نتائج الاسترجاع؛ ظهرت نتائج حكومية غير مرتبطة بالاختيار واستُبعدت من المقارنة.",
         "المقال القائم يغطي السيناريو والنقل والتكامل؛ لا توجد إضافة مبررة لمقال مكرر. التعديل المختار يصحح وصف باقات نرفد الحالي ويربط العرض السنوي ودليل المقارنة من موضع القرار. لا ادعاء بأن معايير الاختيار غائبة عن المنافسين."
       ]
+    },
+    {
+      "id": "research-20261212-padel-occupancy-tool",
+      "researchedAt": "2026-12-12",
+      "provider": "Firecrawl Search + Markdown page retrieval",
+      "market": "Saudi Arabia في طلب البحث والاسترجاع. عينة ويب من المزود.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "حاسبة نسبة إشغال ملاعب البادل حساب ساعات الذروة والصيانة",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "تقارير إشغال ملاعب البادل: كيف تعرف ساعات ذروة ملعبك فترفع إيراده",
+              "url": "https://nukhba.agency/blog/padel-court-occupancy-reports-saudi",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "دليل تشغيلي يشرح القسمة على الساعات المتاحة لكل ملعب ويربط النسبة بالتسعير. لا يتضمن مدخلات لحساب النسبة في الصفحة."
+              }
+            },
+            {
+              "title": "تسعير ملاعب البادل: أسعار الذروة وغير الذروة وعطلة الأسبوع",
+              "url": "https://www.lets-padel.com/ar/blog/padel-court-pricing",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "دليل تسعير يفرق بين شرائح ساعات الحجز ويقترح تجربة سعرية. لا يحسب تأثير الإغلاق على الإشغال."
+              }
+            },
+            {
+              "title": "تجهيز وإنشاء ملاعب البادل في السعودية بمعايير FIP | بروفيت",
+              "url": "https://profitsports.solutions/ar/%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "محتوى عن تجهيز الملاعب وتصميمها؛ لا يقدم قياسًا يوميًا للحجوزات."
+              }
+            },
+            {
+              "title": "دليل نقاط بيع أندية البادل والملاعب: تقسيم الفواتير، إنارة IoT والمتجر ...",
+              "url": "https://www.waslasoft.com/ar/blog/padel-club-sports-pos-court-booking-split-payment-guide",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "دليل تجاري يركز على تقسيم المدفوعات وتشغيل الإنارة والمتجر والصيانة. لا يقدم حاسبة إشغال مستقلة."
+              }
+            },
+            {
+              "title": "تصميم وتنفيذ ملاعب بادل في السعودية | بيت الجودة",
+              "url": "https://aljawdahstore.com/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%AF%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة تنفيذ ملاعب تعرض أبعادًا ومراحل تأسيس. لا تقدم حاسبة إشغال تشغيلية."
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "تقارير إشغال ملاعب البادل: كيف تعرف ساعات ذروة ملعبك فترفع إيراده",
+          "url": "https://nukhba.agency/blog/padel-court-occupancy-reports-saudi",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "دليل تشغيلي يشرح القسمة على الساعات المتاحة لكل ملعب ويربط النسبة بالتسعير. لا يتضمن مدخلات لحساب النسبة في الصفحة."
+        },
+        {
+          "title": "تسعير ملاعب البادل: أسعار الذروة وغير الذروة وعطلة الأسبوع",
+          "url": "https://www.lets-padel.com/ar/blog/padel-court-pricing",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "دليل تسعير يفرق بين شرائح ساعات الحجز ويقترح تجربة سعرية. لا يحسب تأثير الإغلاق على الإشغال."
+        },
+        {
+          "title": "تجهيز وإنشاء ملاعب البادل في السعودية بمعايير FIP | بروفيت",
+          "url": "https://profitsports.solutions/ar/%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "محتوى عن تجهيز الملاعب وتصميمها؛ لا يقدم قياسًا يوميًا للحجوزات."
+        },
+        {
+          "title": "دليل نقاط بيع أندية البادل والملاعب: تقسيم الفواتير، إنارة IoT والمتجر ...",
+          "url": "https://www.waslasoft.com/ar/blog/padel-club-sports-pos-court-booking-split-payment-guide",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "دليل تجاري يركز على تقسيم المدفوعات وتشغيل الإنارة والمتجر والصيانة. لا يقدم حاسبة إشغال مستقلة."
+        },
+        {
+          "title": "تصميم وتنفيذ ملاعب بادل في السعودية | بيت الجودة",
+          "url": "https://aljawdahstore.com/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%AF%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة تنفيذ ملاعب تعرض أبعادًا ومراحل تأسيس. لا تقدم حاسبة إشغال تشغيلية."
+        }
+      ]
+    },
+    {
+      "id": "research-20261212-comparisons-1",
+      "researchedAt": "2026-12-12",
+      "provider": "Firecrawl Search + Markdown page retrieval",
+      "market": "Saudi Arabia في طلب البحث والاسترجاع. عينة ويب من المزود.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "بديل برنامج GymTrics لإدارة الجيم",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "برنامج ادارة جيم Gym – جيمستا",
+              "url": "https://gymista.net/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج جيمستا للنوادي."
+              }
+            },
+            {
+              "title": "عن سيستم جيماوي - جيماوي | برنامج ادارة الجيم والنوادي الرياضية",
+              "url": "https://demo.gymmawy.com/ar",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة عرض لنظام جيماوي."
+              }
+            },
+            {
+              "title": "برنامج إدارة النوادي الرياضية والجيم ومراكز اللياقة البدنية والرشاقة",
+              "url": "https://www.daftra.com/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D9%85-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D9%84%D9%8A%D8%A7%D9%82%D8%A9/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج دفترة للإدارة والمالية."
+              }
+            },
+            {
+              "title": "دفتر جيم - برنامج إدارة الجيمات والأكاديميات الرياضية",
+              "url": "https://daftargym.com/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج دفتر جيم للأندية والأكاديميات."
+              }
+            },
+            {
+              "title": "أفضل 5 برامج عربية لإدارة الجيم والنوادي الرياضية في السعودية 2026",
+              "url": "https://www.nozomak.com/articles/best-gym-management-software-saudi-arabia",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "قائمة تجارية عن اختيار برامج إدارة الأندية في السعودية."
+              }
+            }
+          ]
+        },
+        {
+          "query": "نرفد مقارنة GymTrics برنامج إدارة الجيم",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "برنامج ادارة جيم Gym – جيمستا",
+              "url": "https://gymista.net/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج جيمستا لإدارة الجيم."
+              }
+            },
+            {
+              "title": "أفضل 5 برامج عربية لإدارة الجيم والنوادي الرياضية في السعودية 2026",
+              "url": "https://www.nozomak.com/articles/best-gym-management-software-saudi-arabia",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "مقال فئة عن برامج الجيم في السوق السعودي."
+              }
+            },
+            {
+              "title": "برنامج إدارة النوادي الرياضية والجيم ومراكز اللياقة البدنية والرشاقة",
+              "url": "https://www.daftra.com/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D9%85-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D9%84%D9%8A%D8%A7%D9%82%D8%A9/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة برنامج دفترة للأندية."
+              }
+            },
+            {
+              "title": "نظام إدارة النوادي الرياضية في السعودية",
+              "url": "https://gym-engine.com/sa",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منصة Gym Engine للسوق السعودي."
+              }
+            },
+            {
+              "title": "نظم إدارة النوادي الرياضية GYM CRM Solutions‎ (@GymCrm)",
+              "url": "https://www.facebook.com/GymCrm/",
+              "inspection": {
+                "status": "not-opened",
+                "checkedAt": null,
+                "summary": "ظهر حساب اجتماعي، ولم يعد المزود متن الصفحة."
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "برنامج ادارة جيم Gym – جيمستا",
+          "url": "https://gymista.net/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة منتج جيمستا لإدارة الجيم."
+        },
+        {
+          "title": "عن سيستم جيماوي - جيماوي | برنامج ادارة الجيم والنوادي الرياضية",
+          "url": "https://demo.gymmawy.com/ar",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة عرض لنظام جيماوي."
+        },
+        {
+          "title": "برنامج إدارة النوادي الرياضية والجيم ومراكز اللياقة البدنية والرشاقة",
+          "url": "https://www.daftra.com/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D9%85-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D9%84%D9%8A%D8%A7%D9%82%D8%A9/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة برنامج دفترة للأندية."
+        },
+        {
+          "title": "دفتر جيم - برنامج إدارة الجيمات والأكاديميات الرياضية",
+          "url": "https://daftargym.com/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة منتج دفتر جيم للأندية والأكاديميات."
+        },
+        {
+          "title": "أفضل 5 برامج عربية لإدارة الجيم والنوادي الرياضية في السعودية 2026",
+          "url": "https://www.nozomak.com/articles/best-gym-management-software-saudi-arabia",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "مقال فئة عن برامج الجيم في السوق السعودي."
+        },
+        {
+          "title": "نظام إدارة النوادي الرياضية في السعودية",
+          "url": "https://gym-engine.com/sa",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة منصة Gym Engine للسوق السعودي."
+        }
+      ]
+    },
+    {
+      "id": "research-20261212-comparisons-2",
+      "researchedAt": "2026-12-12",
+      "provider": "Firecrawl Search + Markdown page retrieval",
+      "market": "Saudi Arabia في طلب البحث والاسترجاع. عينة ويب من المزود.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "بديل IDS Fitness برنامج إدارة النوادي السعودية",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "منصة واحدة.كل العمليات.و0% عمولة إضافية. - IDS Fitness",
+              "url": "https://idsfitness.com/ar/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "الموقع الرسمي لـ IDS Fitness بالعربية ويعرض نطاق المنتج وباقاته."
+              }
+            },
+            {
+              "title": "برنامج ادارة جيم Gym – جيمستا",
+              "url": "https://gymista.net/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج جيمستا للنوادي."
+              }
+            },
+            {
+              "title": "eclubs: برنامج إدارة النوادي الرياضية و الجيم في السعودية | إدارة الإشتراكات و ...",
+              "url": "https://eclubs.co/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة منتج eClubs للعضويات والعمليات."
+              }
+            },
+            {
+              "title": "نظام إدارة الأندية الرياضية DigitalGYM",
+              "url": "https://aamalsoft.com.sa/services/digital-gym-ar",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "الصفحة التعريفية لنظام DigitalGYM."
+              }
+            },
+            {
+              "title": "نظام إدارة الأندية الرياضية | Digital GYM",
+              "url": "https://www.youtube.com/watch?v=Ti4L08-rNXw",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "شرح مصور لنظام DigitalGYM."
+              }
+            }
+          ]
+        },
+        {
+          "query": "نرفد مقارنة IDS Fitness السعودية",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "منصة واحدة.كل العمليات.و0% عمولة إضافية. - IDS Fitness",
+              "url": "https://idsfitness.com/ar/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "الموقع الرسمي لـ IDS Fitness بالعربية."
+              }
+            },
+            {
+              "title": "صالة ألعاب رياضية متميزة بتسهيلات عالمية المستوى في المملكة العربية ...",
+              "url": "https://in2fitness.sa/ab/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة نادٍ رياضي للمستهلكين."
+              }
+            },
+            {
+              "title": "Our partners at Core Health & Fitness are showcasing the future of ...",
+              "url": "https://www.instagram.com/reel/DXe3czyjJWs/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "منشور عن معدات النوادي من علامة مختلفة."
+              }
+            },
+            {
+              "title": "About iN2 Fitness - Redefining Health in Saudi Arabia",
+              "url": "https://in2fitness.sa/about-us/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة تعريفية بسلسلة أندية للمستهلكين."
+              }
+            },
+            {
+              "title": "مقارنة أندية رياضية في السعودية — قارنها",
+              "url": "https://qarnha.com/gym/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "مقارنة اشتراكات أندية للمستهلكين."
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "منصة واحدة.كل العمليات.و0% عمولة إضافية. - IDS Fitness",
+          "url": "https://idsfitness.com/ar/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "الموقع الرسمي لـ IDS Fitness بالعربية."
+        },
+        {
+          "title": "برنامج ادارة جيم Gym – جيمستا",
+          "url": "https://gymista.net/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة منتج جيمستا للنوادي."
+        },
+        {
+          "title": "eclubs: برنامج إدارة النوادي الرياضية و الجيم في السعودية | إدارة الإشتراكات و ...",
+          "url": "https://eclubs.co/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة منتج eClubs للعضويات والعمليات."
+        },
+        {
+          "title": "نظام إدارة الأندية الرياضية DigitalGYM",
+          "url": "https://aamalsoft.com.sa/services/digital-gym-ar",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "الصفحة التعريفية لنظام DigitalGYM."
+        },
+        {
+          "title": "نظام إدارة الأندية الرياضية | Digital GYM",
+          "url": "https://www.youtube.com/watch?v=Ti4L08-rNXw",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "شرح مصور لنظام DigitalGYM."
+        },
+        {
+          "title": "صالة ألعاب رياضية متميزة بتسهيلات عالمية المستوى في المملكة العربية ...",
+          "url": "https://in2fitness.sa/ab/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة نادٍ رياضي للمستهلكين."
+        },
+        {
+          "title": "Our partners at Core Health & Fitness are showcasing the future of ...",
+          "url": "https://www.instagram.com/reel/DXe3czyjJWs/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "منشور عن معدات النوادي من علامة مختلفة."
+        },
+        {
+          "title": "About iN2 Fitness - Redefining Health in Saudi Arabia",
+          "url": "https://in2fitness.sa/about-us/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة تعريفية بسلسلة أندية للمستهلكين."
+        },
+        {
+          "title": "مقارنة أندية رياضية في السعودية — قارنها",
+          "url": "https://qarnha.com/gym/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "مقارنة اشتراكات أندية للمستهلكين."
+        }
+      ]
+    },
+    {
+      "id": "research-20261212-comparisons-3",
+      "researchedAt": "2026-12-12",
+      "provider": "Firecrawl Search + Markdown page retrieval",
+      "market": "Saudi Arabia في طلب البحث والاسترجاع. عينة ويب من المزود.",
+      "googleSaudiVerified": false,
+      "queries": [
+        {
+          "query": "بديل AskFlow نظام حجوزات ملاعب البادل السعودية",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "نظام حجز ملاعب البادل النسائية في السعودية: إدارة الفترات",
+              "url": "https://nukhba.agency/blog/padel-women-courts-booking-saudi",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "دليل لتقسيم فترات الملاعب النسائية، مع أثر الفترات على الإشغال."
+              }
+            },
+            {
+              "title": "الاتحاد السعودي للبادل: saudi padel",
+              "url": "https://saudipadel.sa/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "الموقع الرسمي للاتحاد السعودي للبادل."
+              }
+            },
+            {
+              "title": "نظام إدارة الأندية الرياضية وملاعب البادل",
+              "url": "https://mahjoz.io/industries/sports-clubs",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة نظام محجوز للمنشآت الرياضية."
+              }
+            },
+            {
+              "title": "ملاعب البدل - Zari",
+              "url": "https://zariloyalty.com/sector-detail.html?view=substitute-courts",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "صفحة نظام ولاء للملاعب."
+              }
+            },
+            {
+              "title": "احجز ملاعب البادل بسهولة عبر التطبيق واستفد من عروض الشركاء والخصومات ...",
+              "url": "https://www.instagram.com/p/DgkqIsbmfr8/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "منشور اجتماعي عن خصم حجز للمستهلكين."
+              }
+            }
+          ]
+        },
+        {
+          "query": "نرفد مقارنة AskFlow برنامج حجز ملاعب",
+          "searchedAt": "2026-12-12",
+          "results": [
+            {
+              "title": "منصة قولاتو",
+              "url": "https://golatoapp.com/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "منصة حجز للاعبين."
+              }
+            },
+            {
+              "title": "تصميم تطبيق حجز ملاعب كرة قدم وبادل",
+              "url": "https://matrixclouds.com/ar/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AD%D8%AC%D8%B2-%D9%85%D9%84%D8%A7%D8%B9%D8%A8/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "عرض تطوير تطبيق حجز ملاعب."
+              }
+            },
+            {
+              "title": "سوكر فيلد - الصفحة الرئيسية",
+              "url": "https://soccer-field.net/",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "موقع حجز ملاعب."
+              }
+            },
+            {
+              "title": "حجز الملاعب عن طريق تطبيق سهل",
+              "url": "https://www.instagram.com/reel/DOoellIjSbg/?hl=ar",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "إعلان عن تطبيق للحجز."
+              }
+            },
+            {
+              "title": "نظام إدارة الأندية الرياضية وملاعب البادل",
+              "url": "https://mahjoz.io/industries/sports-clubs",
+              "inspection": {
+                "status": "opened",
+                "checkedAt": "2026-12-12",
+                "summary": "عرض برنامج للمنشآت الرياضية."
+              }
+            }
+          ]
+        }
+      ],
+      "pageChecks": [
+        {
+          "title": "نظام حجز ملاعب البادل النسائية في السعودية: إدارة الفترات",
+          "url": "https://nukhba.agency/blog/padel-women-courts-booking-saudi",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "دليل لتقسيم فترات الملاعب النسائية، مع أثر الفترات على الإشغال."
+        },
+        {
+          "title": "الاتحاد السعودي للبادل: saudi padel",
+          "url": "https://saudipadel.sa/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "الموقع الرسمي للاتحاد السعودي للبادل."
+        },
+        {
+          "title": "نظام إدارة الأندية الرياضية وملاعب البادل",
+          "url": "https://mahjoz.io/industries/sports-clubs",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "عرض برنامج للمنشآت الرياضية."
+        },
+        {
+          "title": "ملاعب البدل - Zari",
+          "url": "https://zariloyalty.com/sector-detail.html?view=substitute-courts",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "صفحة نظام ولاء للملاعب."
+        },
+        {
+          "title": "احجز ملاعب البادل بسهولة عبر التطبيق واستفد من عروض الشركاء والخصومات ...",
+          "url": "https://www.instagram.com/p/DgkqIsbmfr8/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "منشور اجتماعي عن خصم حجز للمستهلكين."
+        },
+        {
+          "title": "منصة قولاتو",
+          "url": "https://golatoapp.com/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "منصة حجز للاعبين."
+        },
+        {
+          "title": "تصميم تطبيق حجز ملاعب كرة قدم وبادل",
+          "url": "https://matrixclouds.com/ar/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AD%D8%AC%D8%B2-%D9%85%D9%84%D8%A7%D8%B9%D8%A8/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "عرض تطوير تطبيق حجز ملاعب."
+        },
+        {
+          "title": "سوكر فيلد - الصفحة الرئيسية",
+          "url": "https://soccer-field.net/",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "موقع حجز ملاعب."
+        },
+        {
+          "title": "حجز الملاعب عن طريق تطبيق سهل",
+          "url": "https://www.instagram.com/reel/DOoellIjSbg/?hl=ar",
+          "status": "opened",
+          "checkedAt": "2026-12-12",
+          "summary": "إعلان عن تطبيق للحجز."
+        }
+      ]
     }
   ],
   "opportunities": [
@@ -10652,6 +11256,124 @@
       "decision": "update-existing",
       "reason": "الجرد الحي يتضمن 59 منشورًا وثلاث مسودات. الدليل القائم يجيب عن نية الاختيار؛ فقرة الباقات كانت لا تزال تسمي العرض مقترحات إطلاق، وصُححت مع رابطين سياقيين دون تغيير أسعار أو قدرات المنتج.",
       "reviewedAt": "2026-12-03",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261212-padel-occupancy-tool",
+      "phrase": "حاسبة نسبة إشغال ملاعب البادل",
+      "variants": [
+        "حساب نسبة إشغال ملعب بادل",
+        "حساب إشغال ملاعب البادل في الذروة وخارجها"
+      ],
+      "audience": "مدير ملعب البادل ومسؤول متابعة الحجوزات",
+      "intent": "informational",
+      "categoryKey": "academy-bookings",
+      "researchIds": [
+        "research-20261212-padel-occupancy-tool"
+      ],
+      "demandEvidence": "تشرح نتائج موجهة للسعودية حساب الإشغال واستخدامه لتوزيع الحجوزات. سجل Search Console ظهورًا سعوديًا واحدًا على دليل الإشغال لاستعلام حجز تجاري مختلف خلال 12 نوفمبر إلى 9 ديسمبر. حجم طلب عبارة الحاسبة غير متاح.",
+      "competitionRationale": "نتائج العينة تجمع أدلة تشغيل وتسعير وصفحات تجهيز. لم تتضمن الصفحات الخمس حاسبة تدخل فيها ساعات الإغلاق وتعرض النسبة الموزونة للذروة وخارجها.",
+      "confidence": "متوسطة لملاءمة الأداة. حجم البحث وصعوبة المنافسة غير متحققين.",
+      "volume": null,
+      "difficulty": null,
+      "target": "/tools/padel-court-occupancy",
+      "relatedExistingTargets": [
+        "/articles/padel-court-occupancy-report",
+        "/solutions/bookings",
+        "/articles/court-maintenance-booking-disruption"
+      ],
+      "distinctValue": "حاسبة مباشرة دون حساب مستخدم، تحسب الساعات المتاحة بعد الإغلاق والنسب لكل فترة والإجمالي الموزون والساعات بلا حجز.",
+      "status": "assigned",
+      "decision": "reuse",
+      "reason": "إعادة استخدام تعريف الإشغال من دليل نرفد وتطبيقه في أداة حساب مستقلة. يجيب الدليل عن إعداد تقرير تشغيلي، وتبقى صفحة الحل وجهة التقييم التجاري.",
+      "reviewedAt": "2026-12-12",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261212-comparisons-1",
+      "phrase": "بديل برنامج GymTrics لإدارة الجيم",
+      "variants": [
+        "نرفد مقارنة GymTrics برنامج إدارة الجيم"
+      ],
+      "audience": "صاحب القرار عند تقييم مزوّدي برامج المنشآت الرياضية في السعودية",
+      "intent": "commercial",
+      "categoryKey": "technology",
+      "researchIds": [
+        "research-20261212-comparisons-1"
+      ],
+      "demandEvidence": "لا يظهر اسم المنافس في الاستعلامات السعودية المكشوفة في الفترة المفحوصة. ظهرت نتائج فئة عامة أو صفحات مزوّدين عند البحث النوعي. حجم البحث غير متاح.",
+      "competitionRationale": "لم تعرض النتائج الخمس لكل صيغة مقارنة مباشرة بين نرفد والمزوّد. وجود نتائج فئة عامة لا يثبت طلب مقارنة بعينها.",
+      "confidence": "منخفضة بشأن الطلب على مقارنة تحمل اسم المنافس.",
+      "volume": null,
+      "difficulty": null,
+      "target": null,
+      "relatedExistingTargets": [
+        "/articles/choose-sports-club-management-system",
+        "/pricing"
+      ],
+      "distinctValue": "عند ثبوت الطلب، يمكن مقارنة دورة تشغيل متطابقة بكلفة ونطاق موثقين من صفحات الطرفين.",
+      "status": "researched",
+      "decision": "research-more",
+      "reason": "تؤجل صفحتا البديل والمقارنة حتى يظهر دليل طلب على اسم GymTrics وتتوفر مادة مباشرة للمقارنة.",
+      "reviewedAt": "2026-12-12",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261212-comparisons-2",
+      "phrase": "بديل IDS Fitness برنامج إدارة النوادي السعودية",
+      "variants": [
+        "نرفد مقارنة IDS Fitness السعودية"
+      ],
+      "audience": "صاحب القرار عند تقييم مزوّدي برامج المنشآت الرياضية في السعودية",
+      "intent": "commercial",
+      "categoryKey": "technology",
+      "researchIds": [
+        "research-20261212-comparisons-2"
+      ],
+      "demandEvidence": "لا يظهر اسم المنافس في الاستعلامات السعودية المكشوفة في الفترة المفحوصة. ظهرت نتائج فئة عامة أو صفحات مزوّدين عند البحث النوعي. حجم البحث غير متاح.",
+      "competitionRationale": "لم تعرض النتائج الخمس لكل صيغة مقارنة مباشرة بين نرفد والمزوّد. وجود نتائج فئة عامة لا يثبت طلب مقارنة بعينها.",
+      "confidence": "منخفضة بشأن الطلب على مقارنة تحمل اسم المنافس.",
+      "volume": null,
+      "difficulty": null,
+      "target": null,
+      "relatedExistingTargets": [
+        "/articles/choose-sports-club-management-system",
+        "/pricing"
+      ],
+      "distinctValue": "عند ثبوت الطلب، يمكن مقارنة دورة تشغيل متطابقة بكلفة ونطاق موثقين من صفحات الطرفين.",
+      "status": "researched",
+      "decision": "research-more",
+      "reason": "تؤجل صفحتا البديل والمقارنة حتى يظهر دليل طلب على اسم IDS Fitness وتتوفر مادة مباشرة للمقارنة.",
+      "reviewedAt": "2026-12-12",
+      "history": []
+    },
+    {
+      "id": "opportunity-20261212-comparisons-3",
+      "phrase": "بديل AskFlow نظام حجوزات ملاعب البادل السعودية",
+      "variants": [
+        "نرفد مقارنة AskFlow برنامج حجز ملاعب"
+      ],
+      "audience": "صاحب القرار عند تقييم مزوّدي برامج المنشآت الرياضية في السعودية",
+      "intent": "commercial",
+      "categoryKey": "academy-bookings",
+      "researchIds": [
+        "research-20261212-comparisons-3"
+      ],
+      "demandEvidence": "لا يظهر اسم المنافس في الاستعلامات السعودية المكشوفة في الفترة المفحوصة. ظهرت نتائج فئة عامة أو صفحات مزوّدين عند البحث النوعي. حجم البحث غير متاح.",
+      "competitionRationale": "لم تعرض النتائج الخمس لكل صيغة مقارنة مباشرة بين نرفد والمزوّد. وجود نتائج فئة عامة لا يثبت طلب مقارنة بعينها.",
+      "confidence": "منخفضة بشأن الطلب على مقارنة تحمل اسم المنافس.",
+      "volume": null,
+      "difficulty": null,
+      "target": null,
+      "relatedExistingTargets": [
+        "/articles/choose-sports-club-management-system",
+        "/solutions/bookings"
+      ],
+      "distinctValue": "عند ثبوت الطلب، يمكن مقارنة دورة تشغيل متطابقة بكلفة ونطاق موثقين من صفحات الطرفين.",
+      "status": "researched",
+      "decision": "research-more",
+      "reason": "تؤجل صفحتا البديل والمقارنة حتى يظهر دليل طلب على اسم AskFlow وتتوفر مادة مباشرة للمقارنة.",
+      "reviewedAt": "2026-12-12",
       "history": []
     }
   ]

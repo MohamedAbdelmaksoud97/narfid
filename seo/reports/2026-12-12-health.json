@@ -1,0 +1,67 @@
+{
+  "crawl": {
+    "checkedAt": "2026-12-11T22:14:05.456Z",
+    "site": "https://www.narfid.com",
+    "allFinal200": true,
+    "allFirstAttempt200": true,
+    "allSitemapCanonicalSelf": true,
+    "allIndexable": true,
+    "allExistingSchemasValid": true,
+    "allSitemapLinked": true,
+    "transientFailures": [],
+    "missingMetadataOrH1": [],
+    "absentMain": [],
+    "canonicalMismatches": [],
+    "disallowedPublicPaths": [],
+    "duplicateTitles": [],
+    "duplicateDescriptions": [
+      [
+        "https://www.narfid.com/articles",
+        "https://www.narfid.com/articles?page=2",
+        "https://www.narfid.com/articles?page=3",
+        "https://www.narfid.com/articles?page=4",
+        "https://www.narfid.com/articles?page=5"
+      ]
+    ],
+    "pages": 76,
+    "sitemapUrls": 72,
+    "internalTargets": 77,
+    "fragmentLinks": 367,
+    "p95ms": 355,
+    "maxMs": 504,
+    "transportRetries": [],
+    "issues": [],
+    "timingMethod": "Single location wall time for a complete document download, not Core Web Vitals.",
+    "apexPricingRedirect": {
+      "status": 308,
+      "location": "https://www.narfid.com/pricing"
+    }
+  },
+  "pricing": {
+    "source": "lib/landing-content.ts and pre-release production HTML",
+    "status": 200,
+    "prices": [
+      {
+        "sar": 1800,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 3300,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 4200,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 6600,
+        "presentInLiveHtml": true
+      }
+    ]
+  },
+  "facts": {
+    "base": "226ecee",
+    "previousCommits": [],
+    "changesRequired": []
+  }
+}

@@ -49,6 +49,7 @@ function allowed(path: string) {
       "/contact",
       "/technology-partnership",
       "/visual-identity",
+      "/tools/padel-court-occupancy",
       "/authors/",
     ].some(
       (prefix) =>

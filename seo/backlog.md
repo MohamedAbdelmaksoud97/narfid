@@ -1,4 +1,4 @@
-# Backlog — 2026-12-11
+# Backlog — 2026-12-12
 
 Ordered by expected buyer value per effort, using qualitative evidence; signups/hour cannot yet be estimated from this small baseline. No numeric search volume or ranking assumptions.
 
@@ -27,7 +27,8 @@ The owner-confirmed Saudi Keyword Planner export now supplies monthly estimates 
 | Done daily, 2026-12-08 | مقالات إدارة المؤسسات الرياضية → `/articles` and pages 2–5 | Added CollectionPage/ItemList JSON-LD from the same published rows as the visible cards | Each page describes its own canonical and visible items, with escaped JSON. All five lists matched their rendered cards in the production preview. This is a semantic enhancement; no ranking or rich-result improvement is claimed. [Report](reports/2026-12-08.md). |
 | P2 weekly | Relevant terms in positions 8–20 | Compare real query rows with three current result pages and improve the owning page | The December 3 and December 11 weekly reports disclosed no query in positions 8–20. Next review December 18. |
 | P3 | AI category questions → `ai-prompts.md` | Obtain actual assistant-answer/citation samples through an authorized connected provider | All 25 questions are unchecked. Web snippets do not substitute for assistant answers. |
-| P3 monthly | Comparisons, calculators and link prospects | Reuse existing intent research; build only a distinctive page/tool and draft named outreach after verifying demand and sources | Map due 2026-12-12. No comparison matrix, calculator, directory submission or mail generated merely to fill a quota. |
+| Done monthly, December 12 | حاسبة نسبة إشغال ملاعب البادل → `/tools/padel-court-occupancy` | Added a browser calculator for occupancy during and outside peak hours, with closure hours and weighted totals | Three inbound links, server-rendered formula, sitemap and WebApplication schema. Validate conversion from consented visits once data accumulates. [Report](reports/2026-12-12.md). |
+| P3 monthly | Alternatives to GymTrics, IDS Fitness, and AskFlow and the corresponding narfid comparisons | Recheck exact brand queries and obtain first-hand evidence for the same workflow in both products before assigning a page | Six gap rows in the map. The Saudi-targeted search sample surfaced product pages, general category guides and consumer pages. The named queries are absent from disclosed Saudi Search Console rows. |
 
 ## Current follow-up
 
@@ -42,7 +43,8 @@ The owner-confirmed Saudi Keyword Planner export now supplies monthly estimates 
 - P3 — Actual answers/citations need an authorized answer provider; all 25 prompts remain unverified. Ahrefs would add backlink/organic difficulty evidence. Retain available Keyword Planner volumes.
 - Done daily, December 11 — برنامج إدارة نادي رياضي بديل اكسل → `/articles/choose-sports-club-management-system`. Added one direct link from the pricing checklist so buyers can prepare a demonstration based on their own workflow. The guide was previously three clicks from home. [Crawl and link context](reports/2026-12-11-health.json).
 - P1 — December 11 intercepted browser checks still observed the Google tag attempt a page view with a synthetic query string while the manual page-view command was suppressed. The baseline captured one request in this run. Resolve the query-bearing request and verify navigation counts independently before relying on view totals. [Verification](reports/2026-12-11-verification.json).
-- Next weekly December 18. Monthly map rebuild December 12.
+- December 12 spot checks returned `NEUTRAL` for both the buying guide and reception procedure. The latter has 12 internal linking pages, so prioritize a fresh Google inspection over adding more links solely for discovery. [Evidence](reports/2026-12-12-monthly-metrics.json).
+- Next weekly review December 18. Next monthly map rebuild January 11, 2027.
 
 No page deleted, redirected, unpublished, or repriced. The initial five inspected commercial search results are existing category product pages; this run uses the already-published operational examples instead of creating overlapping content.
 

@@ -25,6 +25,7 @@ for (let start = 0; ; start += 1000) {
   if (data.length < 1000) break;
 }
 const required = ["/", "/about", "/contact", "/pricing", "/technology-partnership", "/visual-identity", "/authors/nerved-team",
+  "/tools/padel-court-occupancy",
   ...["memberships", "bookings", "point-of-sale", "kitchen-inventory", "branches"].map((slug) => `/solutions/${slug}`),
   ...Array.from({ length: Math.max(1, Math.ceil(articles.length / 12)) }, (_, i) => `/articles/page/${i + 1}`),
   ...articles.map((article) => `/articles/${article.slug}`)];

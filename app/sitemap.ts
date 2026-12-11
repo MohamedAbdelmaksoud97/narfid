@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/contact",
     "/technology-partnership",
     "/visual-identity",
+    "/tools/padel-court-occupancy",
     "/authors/nerved-team",
     ...solutions.map((s) => `/solutions/${s.slug}`),
   ].map((path) => ({ url: absoluteUrl(path) }));

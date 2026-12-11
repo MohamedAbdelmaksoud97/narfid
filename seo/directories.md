@@ -10,4 +10,20 @@ Homepage: https://www.narfid.com
 Category: sports institution management software / technology provider.
 Commercial action: request a demonstration, not instant self-service signup.
 
-Before adding a directory here: verify the real category URL, audience, editorial eligibility, link attributes and full fee/renewal terms; prepare copy for that actual form. Do not fabricate a contact email, Saudi address, legal entity, review, customer count or certification. No accounts, submissions or paid purchases in this run.
+## Listing drafts reviewed on 2026-12-12
+
+### Capterra Gym Management
+
+The category covers memberships, attendance, classes, and scheduling for gym buyers. Capterra says product profiles are free and distinguishes them from paid referral CTAs. The free profile's outbound destination and link attributes were unverified, and local Saudi referral volume is unknown. [Category](https://www.capterra.com/gym-management-software/) · [Vendor entry](https://www.capterra.com/vendors/) · [Free and paid profile terms](https://www.capterra.com/resources/how-we-ensure-transparency/).
+
+- Product name — narfid
+- Website — https://www.narfid.com
+- Product description — narfid is management software for sports facilities in Saudi Arabia. It brings memberships, attendance, court and class bookings, point of sale, collections, and reporting into one system. Operators can request a demo to review the workflows and annual plan for their facility.
+
+### G2 Gym Management
+
+G2 offers a free basic profile and reviews B2B product eligibility and category placement. The Gym Management category describes membership, class scheduling, and payment-related workflows. Placement and the free profile's outbound link attributes are unverified. [Category](https://www.g2.com/categories/gym-management) · [Submission and eligibility](https://documentation.g2.com/help/docs/finding-or-listing-a-product-on-g2) · [Free profile terms](https://sell.g2.com/profiles).
+
+- Product name — narfid
+- Website — https://www.narfid.com
+- Product description — narfid helps Saudi sports clubs manage memberships, attendance, court and class bookings, and front-desk sales. Clubs can review annual plans and request a demo for their services and locations. Custom apps and integrations are scoped separately.

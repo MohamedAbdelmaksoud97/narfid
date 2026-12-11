@@ -119,7 +119,7 @@ function publicFilter(country: SearchCountry) {
             stringFilter: {
               matchType: "FULL_REGEXP",
               value:
-                "^/(articles(/[-a-z0-9]+)?|solutions/[-a-z0-9]+|pricing|about|contact|technology-partnership|visual-identity|authors/nerved-team)?/?$",
+                "^/(articles(/[-a-z0-9]+)?|solutions/[-a-z0-9]+|pricing|about|contact|technology-partnership|visual-identity|tools/padel-court-occupancy|authors/nerved-team)?/?$",
             },
           },
         },

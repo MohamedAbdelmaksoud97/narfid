@@ -1,13 +1,19 @@
 # SEO autopilot — narfid
 
-## Latest review — 2026-12-11
+## Latest review — 2026-12-12
+
+- The monthly keyword rebuild matched every one of the 72 existing sitemap URLs to one primary query. The occupancy calculator adds a 73rd owner. Six branded comparison and alternative queries remain unassigned pending demand evidence. [Keyword map](keyword-map.csv) · [Monthly report](reports/2026-12-12.md).
+- In the final November 12–December 9 Search Console window, Saudi Arabia recorded 77 impressions and 1 click; worldwide, 170 impressions and 20 clicks. GA4 had no rows for the current comparison window. Two previously flagged guides returned non-indexed results in the fresh three-URL inspection sample. [Metrics](reports/2026-12-12-monthly-metrics.json).
+- The pre-release crawl found 76 public pages, all HTTP 200, and the annual prices matched the catalog. [Health](reports/2026-12-12-health.json).
+
+Last daily run: 2026-12-12. Last weekly run: 2026-12-11. Last monthly map rebuild: 2026-12-12. Next weekly review: 2026-12-18. Next monthly map rebuild: 2027-01-11.
+
+## Review — 2026-12-11
 
 - The live crawl checked 76 pages, 72 sitemap URLs, 77 internal targets and 367 fragment links. All public pages returned 200 on the first attempt. The annual prices matched the catalog. [Crawl and facts](reports/2026-12-11-health.json).
 - Google URL Inspection returned 70 PASS. The buying guide is discovered and awaiting indexing. Google does not recognize the reception guide. [Inspections](reports/2026-12-11-metrics.json).
 - Final Search Console data for December 3–9 versus November 26–December 2: Saudi Arabia 32 impressions and no clicks versus 19 and one. Worldwide 46 and no clicks versus 33 and one. There were no disclosed queries in positions 8–20. The GA4 weekly requests succeeded, with no rows in either period or country scope. Qualified demo requests remain unverified. [Search Console](reports/2026-12-11-weekly-search.json) · [GA4](reports/2026-12-11-weekly-analytics.json).
 - The pricing checklist now leads directly to the existing buying guide. The three competitor sitemap URL sets were unchanged. The Codex automation was already paused. [Daily and weekly report](reports/2026-12-11.md).
-
-Last daily run: 2026-12-11. Last weekly run: 2026-12-11. Setup baseline: 2026-11-12. Monthly keyword map rebuild due 2026-12-12.
 
 ## Review — 2026-12-08
 
