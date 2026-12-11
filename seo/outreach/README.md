@@ -1,3 +1,3 @@
 # Outreach drafts
 
-No named prospect was verified during the 2026-11-12 setup. Do not invent recipient names or addresses. For a future batch verify the actual person's article, explain a specific improvement supported by a narfid page, and save a draft here. No messages sent by this workflow.
+Verify the recipient's article, explain a specific improvement supported by a narfid page, and save the message here. The owner authorized the [padel calculator message](2026-12-12-padel-occupancy.md), sent to the author via his agency's public inbox on 2026-12-12.

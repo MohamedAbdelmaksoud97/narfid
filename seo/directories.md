@@ -1,6 +1,6 @@
 # Directories — setup 2026-11-12
 
-No directory approved or submitted. A domain's authority or a paid placement does not establish relevant buyer traffic or an editorial link.
+Current status on 2026-12-12: no listing submitted or approved. A domain's authority or a paid placement does not establish relevant buyer traffic or an editorial link.
 
 Reusable factual description for later verified listings:
 
@@ -27,3 +27,8 @@ G2 offers a free basic profile and reviews B2B product eligibility and category 
 - Product name — narfid
 - Website — https://www.narfid.com
 - Product description — narfid helps Saudi sports clubs manage memberships, attendance, court and class bookings, and front-desk sales. Clubs can review annual plans and request a demo for their services and locations. Custom apps and integrations are scoped separately.
+
+## Submission attempts on 2026-12-12
+
+- Capterra's vendor portal sent the listing request to G2's seller authorization page. The page requires a validated identity before opening the submission and says proceeding accepts the G2 terms. No submission receipt. [Capterra vendor portal](https://www.capterra.com/vendors/) · [Seller authorization](https://www.g2.com/seller_login).
+- G2's documentation lists the product submission form. Its separate direct link showed G2's device check. The seller authorization reached through Capterra explicitly names both marketplaces. Use that entry point to continue, then verify each marketplace's actual listing status. No submission receipt. [G2 instructions](https://documentation.g2.com/help/docs/finding-or-listing-a-product-on-g2).
