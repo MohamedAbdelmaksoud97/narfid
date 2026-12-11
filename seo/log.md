@@ -1,5 +1,7 @@
 # Shipped SEO changes
 
+- 2026-12-11 — Daily and weekly: linked the [buying guide](https://www.narfid.com/articles/choose-sports-club-management-system) directly from the [pricing checklist](https://www.narfid.com/pricing). Crawled 76 pages, inspected all 72 sitemap URLs and reviewed week-over-week Google data and three competitor sitemaps. [Report](reports/2026-12-11.md).
+
 - 2026-12-08 — Daily: added published-only CollectionPage/ItemList JSON-LD to the [article library](https://www.narfid.com/articles) and its four paginated pages, with matching self-canonicals and visible item lists. Crawled 76 pages, verified current annual prices and refreshed Google reports/three inspections after the owner restored authorization. [Report](reports/2026-12-08.md).
 
 - 2026-12-03 — Daily + weekly: corrected annual-billing wording in the [system-selection guide](https://www.narfid.com/articles/choose-sports-club-management-system) and added contextual pricing and cost-comparison links. Crawled 76 pages, inspected all 72 sitemap URLs (70 PASS), refreshed weekly Google data and diffed three unchanged competitor sitemaps. [Report](reports/2026-12-03.md).

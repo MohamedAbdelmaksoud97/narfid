@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-11T20:22:06.801Z",
+  "implementation": "Add a contextual link from the pricing checklist to the existing public system-selection guide.",
+  "checks": {
+    "lint": "passed",
+    "nextProductionBuild": "passed after running separately from vinext to avoid generated route type collision",
+    "typescript": "passed with Next.js-generated route types",
+    "cloudflareProductionBuild": "passed",
+    "publicPrerenderGate": "59 published articles, 76 public canonical pages, and 295 responsive variants verified",
+    "seoDomainTests": "5 passed"
+  },
+  "preview": [
+    {
+      "environment": "local",
+      "width": 1440,
+      "pricingStatus": 200,
+      "destination": "/articles/choose-sports-club-management-system",
+      "overflow": false
+    },
+    {
+      "environment": "local",
+      "width": 390,
+      "pricingStatus": 200,
+      "destination": "/articles/choose-sports-club-management-system",
+      "overflow": false
+    }
+  ],
+  "analyticsProbe": {
+    "date": "2026-12-11",
+    "method": "Intercepted synthetic requests and fulfilled them locally, without sending collection data to Google.",
+    "observations": [
+      {
+        "mode": "config-location",
+        "attemptedPageViews": 1,
+        "hadSyntheticQueryInPageLocation": true
+      },
+      {
+        "mode": "no-manual",
+        "attemptedPageViews": 1,
+        "hadSyntheticQueryInPageLocation": true
+      },
+      {
+        "mode": "baseline",
+        "attemptedPageViews": 1,
+        "hadSyntheticQueryInPageLocation": true
+      },
+      {
+        "mode": "events-only",
+        "attemptedPageViews": 1,
+        "hadSyntheticQueryInPageLocation": true
+      }
+    ],
+    "conclusion": "The query-bearing page-view attempt persisted without the site manual event. The baseline recorded one request; the earlier duplicate count was not reproduced in this capture."
+  }
+}

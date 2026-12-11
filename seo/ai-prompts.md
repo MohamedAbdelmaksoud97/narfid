@@ -43,3 +43,7 @@ All 25 prompts remain **unverified** across ChatGPT, Perplexity and Google AI Ov
 ## Check 2026-12-03
 
 All 25 assistant answers remain **not verified**: no authorized answer-provider connection is available. Web search was used only for intent research, not as assistant-answer evidence. Corrected the owning article for prompt 02 to describe current annual billing and link to pricing; no claim of a measured AI mention or citation improvement.
+
+## Check 2026-12-11
+
+All 25 answers remain **not verified** for ChatGPT, Perplexity and Google AI Overviews. Today's web results checked buying-guide intent only. The new pricing link helps readers reach the guide that owns prompt 02.

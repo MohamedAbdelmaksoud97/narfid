@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-11T20:14:59.690Z",
+  "source": "Search Console Search Analytics API through the existing read-only authorization, final web data",
+  "timeZone": "America/Los_Angeles",
+  "currentPeriod": {
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-09"
+  },
+  "previousPeriod": {
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-02"
+  },
+  "countries": {
+    "all": {
+      "current": {
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 4.456521739130435
+      },
+      "previous": {
+        "clicks": 1,
+        "impressions": 33,
+        "ctr": 0.030303030303030304,
+        "position": 5.333333333333333
+      },
+      "queries": [
+        {
+          "keys": [
+            "نرفد"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "keys": [
+            "نفلد"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 7.6
+        }
+      ]
+    },
+    "sau": {
+      "current": {
+        "clicks": 0,
+        "impressions": 32,
+        "ctr": 0,
+        "position": 5.0625
+      },
+      "previous": {
+        "clicks": 1,
+        "impressions": 19,
+        "ctr": 0.05263157894736842,
+        "position": 5.631578947368421
+      },
+      "queries": [
+        {
+          "keys": [
+            "نفلد"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 7.6
+        }
+      ]
+    }
+  },
+  "sitemap": {
+    "path": "https://www.narfid.com/sitemap.xml",
+    "lastSubmitted": "2026-11-09T20:57:47.748Z",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "type": "sitemap",
+    "lastDownloaded": "2026-12-02T16:10:33.982Z",
+    "warnings": "0",
+    "errors": "0",
+    "contents": [
+      {
+        "type": "web",
+        "submitted": "72",
+        "indexed": "0"
+      },
+      {
+        "type": "image",
+        "submitted": "59",
+        "indexed": "0"
+      }
+    ]
+  }
+}

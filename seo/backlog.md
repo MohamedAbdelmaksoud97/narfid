@@ -1,4 +1,4 @@
-# Backlog — 2026-12-08
+# Backlog — 2026-12-11
 
 Ordered by expected buyer value per effort, using qualitative evidence; signups/hour cannot yet be estimated from this small baseline. No numeric search volume or ranking assumptions.
 
@@ -40,7 +40,10 @@ The owner-confirmed Saudi Keyword Planner export now supplies monthly estimates 
 - P2 — December 3 weekly data has no new query in positions 8–20; the 28-day report still includes the single older `نظام حجز ملاعب بادل` impression at position 19. Review `/solutions/bookings` after recrawl. Google observed one Saudi impression at position 19 for the educational occupancy guide. The commercial solution now mentions court booking early and adds a cancelled-booking handover scenario. Check the page dimension again before interpreting movement or proposing a separate page. [Evidence](reports/2026-11-26-weekly-search.json).
 - P2 — Inspect the fourteen IDS URLs discovered November 19 if they overlap a measured opportunity. The November 26 sitemap sets had no changes and query gains remain unverified.
 - P3 — Actual answers/citations need an authorized answer provider; all 25 prompts remain unverified. Ahrefs would add backlink/organic difficulty evidence. Retain available Keyword Planner volumes.
-- Next weekly December 10. Monthly map rebuild December 12.
+- Done daily, December 11 — برنامج إدارة نادي رياضي بديل اكسل → `/articles/choose-sports-club-management-system`. Added one direct link from the pricing checklist so buyers can prepare a demonstration based on their own workflow. The guide was previously three clicks from home. [Crawl and link context](reports/2026-12-11-health.json).
+- P1 — All 72 sitemap URLs were re-inspected December 11. The buying guide remains discovered and awaiting indexing; Google still does not recognize the reception guide. Both return 200 and have self-canonicals, server HTML and inbound links. [Inspections](reports/2026-12-11-metrics.json).
+- P1 — December 11 intercepted browser checks still observed the Google tag attempt a page view with a synthetic query string while the manual page-view command was suppressed. The baseline captured one request in this run. Resolve the query-bearing request and verify navigation counts independently before relying on view totals. [Verification](reports/2026-12-11-verification.json).
+- Next weekly December 18. Monthly map rebuild December 12.
 
 No page deleted, redirected, unpublished, or repriced. The initial five inspected commercial search results are existing category product pages; this run uses the already-published operational examples instead of creating overlapping content.
 

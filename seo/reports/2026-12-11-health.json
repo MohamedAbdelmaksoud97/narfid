@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-11T20:19:18.668Z",
+  "crawl": {
+    "site": "https://www.narfid.com",
+    "checkedAt": "2026-12-11T20:16:42.627Z",
+    "allFinal200": true,
+    "allFirstAttempt200": true,
+    "allSitemapCanonicalSelf": true,
+    "allIndexable": true,
+    "allExistingSchemasValid": true,
+    "allSitemapLinked": true,
+    "missingMetadataOrH1": [],
+    "canonicalMismatches": [],
+    "disallowedPublicPaths": [],
+    "duplicateTitles": [],
+    "duplicateDescriptions": [
+      [
+        "https://www.narfid.com/articles",
+        "https://www.narfid.com/articles?page=2",
+        "https://www.narfid.com/articles?page=3",
+        "https://www.narfid.com/articles?page=4",
+        "https://www.narfid.com/articles?page=5"
+      ]
+    ],
+    "pages": 76,
+    "sitemapUrls": 72,
+    "internalTargets": 77,
+    "fragmentLinks": 367,
+    "p95ms": 1494,
+    "maxMs": 2374,
+    "transportRetries": [],
+    "issues": [],
+    "timingMethod": "Wall time through complete server HTML for one request per URL from local network, not Core Web Vitals.",
+    "apexPricingRedirect": {
+      "status": 308,
+      "location": "https://www.narfid.com/pricing"
+    }
+  },
+  "discoveryBeforeChange": [
+    {
+      "url": "https://www.narfid.com/articles/choose-sports-club-management-system",
+      "depthFromHome": 3,
+      "inbound": [
+        "https://www.narfid.com/articles/sports-bookings-capacity-guide",
+        "https://www.narfid.com/articles/club-data-migration-checklist",
+        "https://www.narfid.com/articles/annual-club-software-cost",
+        "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+        "https://www.narfid.com/articles?page=5"
+      ]
+    },
+    {
+      "url": "https://www.narfid.com/articles/gym-reception-attendance-procedure",
+      "depthFromHome": 2,
+      "inbound": [
+        "https://www.narfid.com/solutions/memberships",
+        "https://www.narfid.com/articles/choose-sports-club-management-system",
+        "https://www.narfid.com/articles/club-data-migration-checklist",
+        "https://www.narfid.com/articles/annual-club-software-cost",
+        "https://www.narfid.com/articles/academy-software-demo-checklist",
+        "https://www.narfid.com/articles/academy-children-guardian-records",
+        "https://www.narfid.com/articles/visit-based-membership-packages",
+        "https://www.narfid.com/articles/gym-member-retention-followup",
+        "https://www.narfid.com/articles/womens-club-operations-system",
+        "https://www.narfid.com/articles/new-reception-staff-training",
+        "https://www.narfid.com/articles/membership-renewal-freeze-guide",
+        "https://www.narfid.com/articles?page=4"
+      ]
+    }
+  ],
+  "commercialFacts": {
+    "source": "Live pricing HTML, lib/landing-content.ts and git log 15ab532..HEAD before the run",
+    "httpStatus": 200,
+    "annualPrices": [
+      {
+        "sar": 1800,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 3300,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 4200,
+        "presentInLiveHtml": true
+      },
+      {
+        "sar": 6600,
+        "presentInLiveHtml": true
+      }
+    ],
+    "commitsSinceLastRun": []
+  },
+  "linkContextReview": {
+    "checked": "2026-12-11",
+    "provider": "Web search",
+    "query": "كيف تختار برنامج إدارة نادي رياضي بديل اكسل السعودية نظام إدارة النوادي اختبار عرض توضيحي مقارنة الباقات",
+    "inspected": [
+      "https://aldawli.it/knowledge/choose-gym-management-system/",
+      "https://ark47.ai/ar/systems/gym",
+      "https://shinra.digital/ar/sport/",
+      "https://tennumber.com/ar/pricing",
+      "https://askflow.sa/ar/gym-software"
+    ],
+    "result": "One vendor buying guide and four vendor product or pricing pages. The existing narfid guide supplies examples for requesting a demo based on a real workflow and comparing current annual scope and cost. Add a direct pricing link to the existing owner."
+  }
+}

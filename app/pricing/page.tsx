@@ -102,6 +102,14 @@ export default function PricingPage() {
         <ul>
           <li>راجع عدد الفروع والخدمات التي يعمل بها فريقك اليوم.</li>
           <li>
+            اختر مهمة يومية من عمل فريقك واطلب تنفيذها في العرض التوضيحي.
+            تساعدك أمثلة{" "}
+            <Link href="/articles/choose-sports-club-management-system">
+              دليل اختيار نظام إدارة النادي
+            </Link>{" "}
+            في تجهيز السيناريو.
+          </li>
+          <li>
             حدّد سجلات الأعضاء والاشتراكات والأرصدة التي تحتاج إلى نقلها،
             واختبر عينة باستخدام{" "}
             <Link href="/articles/club-data-migration-checklist">

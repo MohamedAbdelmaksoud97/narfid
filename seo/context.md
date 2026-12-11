@@ -1,6 +1,15 @@
 # SEO autopilot — narfid
 
-## Latest review — 2026-12-08
+## Latest review — 2026-12-11
+
+- The live crawl checked 76 pages, 72 sitemap URLs, 77 internal targets and 367 fragment links. All public pages returned 200 on the first attempt. The annual prices matched the catalog. [Crawl and facts](reports/2026-12-11-health.json).
+- Google URL Inspection returned 70 PASS. The buying guide is discovered and awaiting indexing. Google does not recognize the reception guide. [Inspections](reports/2026-12-11-metrics.json).
+- Final Search Console data for December 3–9 versus November 26–December 2: Saudi Arabia 32 impressions and no clicks versus 19 and one. Worldwide 46 and no clicks versus 33 and one. There were no disclosed queries in positions 8–20. The GA4 weekly requests succeeded, with no rows in either period or country scope. Qualified demo requests remain unverified. [Search Console](reports/2026-12-11-weekly-search.json) · [GA4](reports/2026-12-11-weekly-analytics.json).
+- The pricing checklist now leads directly to the existing buying guide. The three competitor sitemap URL sets were unchanged. The Codex automation was already paused. [Daily and weekly report](reports/2026-12-11.md).
+
+Last daily run: 2026-12-11. Last weekly run: 2026-12-11. Setup baseline: 2026-11-12. Monthly keyword map rebuild due 2026-12-12.
+
+## Review — 2026-12-08
 
 - Daily scope: the last weekly review remains December 3 (next December 10); the full keyword map rebuild remains due December 12. No intervening commits since checkpoint `b99dd54` and no commercial changes. Live annual prices match the current catalog. [Facts](reports/2026-12-08-facts.json).
 - Live crawl: all 72 sitemap URLs and 76 discovered pages returned first-attempt 200, with self-canonicals, server content and inbound links. No missing titles/descriptions, duplicate titles, broken internal targets or fragments. [Health](reports/2026-12-08-health.json).
@@ -16,8 +25,6 @@
 - Board GA4 historical reads failed at Google. A later direct weekly read succeeded without rows for November 26–December 2 and November 19–25 in Saudi/global scopes. Qualified requests and SEO conversions remain unverified. [Weekly analytics](reports/2026-12-03-weekly-analytics.json).
 - Corrected the published buying guide to current annual billing and linked pricing/annual-cost comparison, with no product, price, slug, cover or publication-scope change. Recent code commits only added an internal growth review/prospects board. [Facts](reports/2026-12-03-facts.json) · [Article edit](reports/2026-12-03-article-change.json).
 - All three competitor sitemap sets unchanged. AI answers/citations and backlink/organic difficulty evidence remain unavailable. Next weekly December 10; monthly map rebuild December 12.
-
-Last daily run: 2026-12-08. Last weekly run: 2026-12-03. Setup baseline: 2026-11-12.
 
 ## Daily update — 2026-12-01
 
@@ -122,7 +129,7 @@ Site: https://www.narfid.com
 Product: مزوّد تقني للمؤسسات الرياضية في السعودية، بمنصة تربط العضويات والاشتراكات والحجوزات والتحصيل والمبيعات والوجبات ومخزون المنتجات والفروع.
 Conversion: طلب عرض توضيحي مؤهل بعد متابعة الفريق؛ أحداث التواصل مؤشرات أولية فقط.
 Competitors: Gymtrics, IDS Fitness, AskFlow. Adjacent results: inyad and Sektura.
-Ship mode: commit and normal push to the current branch's upstream after checks, per `AGENTS.md`, and verify the resulting public deployment. Daily Codex schedule at 09:00 Cairo time.
+Ship mode: commit and normal push to the current branch's upstream after checks, per `AGENTS.md`, and verify the resulting public deployment. The 09:00 Cairo Codex schedule was paused as of December 11.
 
 ## Product and claims
 
